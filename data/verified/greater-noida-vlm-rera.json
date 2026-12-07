@@ -1,0 +1,13963 @@
+{
+"engine": "OpenRouter vision model, two independent reads per flat",
+"societies": {
+"s5084353": {
+"docs": [
+{
+"name": "Sanctioned Layout Plan (Of Entire Project)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ10096Submission%20Drawing%20guard%20%26%20meter%20room_001.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ10096Submission Drawing guard & meter room_001.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ10096TYPICAL%20FLOOR%20PLAN%20J1_K1_L1_001.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.397,
+0.642,
+0.503,
+0.783
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.877,
+0.767,
+0.986,
+0.945
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ10096TYPICAL FLOOR PLAN J1_K1_L1_001.pdf"
+}
+]
+},
+"s5028855": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ6838floor%20plans.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ6838floor plans.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ6838floor%20plans%20revised.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"agree": 3,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "all",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ6838floor plans revised.pdf"
+}
+]
+},
+"s5029171": {
+"docs": [
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3774UTILITY_BLOCK_PLAN.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3774UTILITY_BLOCK_PLAN.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3774MARKETING%20PLAN%20OF%20COMMERCIAL%20SECOND%20FLOOR%20PLAN.pdf",
+"status": "not a pdf",
+"pages": [],
+"file": "PRJ3774MARKETING PLAN OF COMMERCIAL SECOND FLOOR PLAN.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3774MARKETING%20PLAN%20OF%20COMMERCIAL%20FIRST%20FLOOR.pdf",
+"status": "not a pdf",
+"pages": [],
+"file": "PRJ3774MARKETING PLAN OF COMMERCIAL FIRST FLOOR.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3774MARKETING%20PLAN%20OF%20COMMERCIALGROUND%20FLOOR.pdf",
+"status": "not a pdf",
+"pages": [],
+"file": "PRJ3774MARKETING PLAN OF COMMERCIALGROUND FLOOR.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3774MARKETING%20PLAN%20OF%20VILLAS.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ3774MARKETING PLAN OF VILLAS.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3774MARKETING%20PLAN%20OF%20COMMERCIAL-THIRD%20FLOOR%20PLAN.pdf",
+"status": "not a pdf",
+"pages": [],
+"file": "PRJ3774MARKETING PLAN OF COMMERCIAL-THIRD FLOOR PLAN.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3774TOWER_NO_-5_FLOOR_PLANS.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.53,
+0.452,
+0.646,
+0.597
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.883,
+0.664,
+0.981,
+0.752
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3774TOWER_NO_-5_FLOOR_PLANS.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3774TOWER_NO_-3_10_FLOOR_PLANS.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.897,
+0.6,
+0.992,
+0.721
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.626,
+0.645,
+0.713,
+0.753
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.899,
+0.725,
+0.985,
+0.809
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3774TOWER_NO_-3_10_FLOOR_PLANS.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3774TOWER_NO_-8_FLOOR_PLANS.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.769,
+0.111,
+0.995,
+0.459
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.768,
+0.473,
+0.982,
+0.801
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.42,
+0.482,
+0.511,
+0.563
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.529,
+0.479,
+0.645,
+0.635
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.41,
+0.895,
+0.504,
+0.98
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3774TOWER_NO_-8_FLOOR_PLANS.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3774TOWER_NO_-2_7_9_FLOOR_PLANS.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.03,
+0.524,
+0.368,
+0.813
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 0
+},
+{
+"box": [
+0.887,
+0.612,
+0.987,
+0.728
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.645,
+0.638,
+0.74,
+0.726
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.897,
+0.74,
+0.983,
+0.824
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.387,
+0.845,
+0.502,
+0.989
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.401,
+0.845,
+0.484,
+0.934
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3774TOWER_NO_-2_7_9_FLOOR_PLANS.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3774TOWER_NO_-4_6_11_FLOOR_PLANS.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.892,
+0.607,
+0.988,
+0.722
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.639,
+0.621,
+0.704,
+0.73
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.495,
+0.632,
+0.595,
+0.728
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.898,
+0.74,
+0.986,
+0.822
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3774TOWER_NO_-4_6_11_FLOOR_PLANS.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3774TOWER_NO_-1_12_FLOOR_PLANS.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.883,
+0.096,
+0.992,
+0.259
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.039,
+0.111,
+0.381,
+0.423
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 0
+},
+{
+"box": [
+0.476,
+0.446,
+0.559,
+0.585
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.722,
+0.446,
+0.808,
+0.58
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.888,
+0.71,
+0.983,
+0.801
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.493,
+0.796,
+0.573,
+0.88
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3774TOWER_NO_-1_12_FLOOR_PLANS.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3774TOWER_NO_-14_FLOOR_PLANS.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.797,
+0.065,
+0.965,
+0.238
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.883,
+0.253,
+0.988,
+0.401
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.889,
+0.693,
+0.986,
+0.785
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3774TOWER_NO_-14_FLOOR_PLANS.pdf"
+}
+]
+},
+"s5071067": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ6695floor%20plans_Compressed.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.126,
+0.051,
+0.725,
+0.437
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ6695floor plans_Compressed.pdf"
+}
+]
+},
+"s5296465": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ6801Floor%20plans-2_Part2_Compressed.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.454,
+0.192,
+0.739,
+0.425
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ6801Floor plans-2_Part2_Compressed.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ6801Floor%20plans-2_Part1_Compressed.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [
+{
+"box": [
+0.488,
+0.497,
+0.787,
+0.729
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [
+{
+"box": [
+0.512,
+0.062,
+0.884,
+0.305
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.126,
+0.106,
+0.652,
+0.432
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.512,
+0.127,
+0.889,
+0.397
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [
+{
+"box": [
+0.512,
+0.12,
+0.889,
+0.394
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ6801Floor plans-2_Part1_Compressed.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ6801Floor%20plans-1_Compressed.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.15,
+0.031,
+0.855,
+0.49
+],
+"bedrooms": [],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [
+{
+"box": [
+0.164,
+0.021,
+0.87,
+0.483
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 0
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ6801Floor plans-1_Compressed.pdf"
+}
+]
+},
+"s5081716": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ6209Unit%20Plans.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.129,
+0.169,
+0.855,
+0.689
+],
+"bedrooms": [],
+"read_a": [
+[
+10.876,
+11.04
+],
+[
+10.023,
+10.892
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 5
+}
+],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ6209Unit Plans.pdf"
+}
+]
+},
+"s5070137": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ4569Tower%20D%20Floor%20Plan.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ4569Tower D Floor Plan.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ4569Tower%20B%20Floor%20Plan.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ4569Tower B Floor Plan.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ4569Tower%20C%20Floor%20Plan.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.333,
+0.629,
+0.584,
+0.906
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ4569Tower C Floor Plan.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ4569Tower%20A%20Floor%20Plan.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.12,
+0.303,
+0.455,
+0.657
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 0
+},
+{
+"box": [
+0.49,
+0.303,
+0.828,
+0.655
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 0
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ4569Tower A Floor Plan.pdf"
+}
+]
+},
+"s5040031": {
+"docs": [
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3817Twr-D%20%26%20G%205th%20to%2022th%20Floor%20Plan.pdf",
+"status": "not a pdf",
+"pages": [],
+"file": "PRJ3817Twr-D & G 5th to 22th Floor Plan.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3817Twr-E%20%26%20F%20Third%20to%2022th%20Floor%20Plan.pdf",
+"status": "not a pdf",
+"pages": [],
+"file": "PRJ3817Twr-E & F Third to 22th Floor Plan.pdf"
+}
+]
+},
+"s5075649": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680STAR%20VILLA%20-Model.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3680STAR VILLA -Model.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680T1%20-%20TYPICAL%20FLOOR%20PLAN.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.829,
+0.74,
+0.947,
+0.886
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 2,
+"unit_type": "2 BHK + 2 TOI. & 3 BHK + 2 TOI.",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": 2,
+"local_sizes": []
+}
+],
+"file": "PRJ3680T1 - TYPICAL FLOOR PLAN.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680T2%20-%20TYPICAL%20FLOOR%20PLAN.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.829,
+0.74,
+0.945,
+0.886
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK SMALL",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3680T2 - TYPICAL FLOOR PLAN.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680T8%20%26%20T9%20%28SKY%20VILLA%29%20LOWER%20FLOOR%20PLAN.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ3680T8 & T9 (SKY VILLA) LOWER FLOOR PLAN.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680T3%20%26%20T5%20-%20TYP%20FLOOR%20PLAN.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.839,
+0.724,
+0.945,
+0.877
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK LARGE",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3680T3 & T5 - TYP FLOOR PLAN.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680T2%20-%20FIRST%20FLOOR%20PLAN.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.829,
+0.74,
+0.945,
+0.886
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK SMALL",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3680T2 - FIRST FLOOR PLAN.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680T1-%20FIRST%20FLOOR%20PLAN.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.829,
+0.74,
+0.945,
+0.886
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 2,
+"unit_type": "2BHK + 2 TOI. & 3 BHK + 2 TOI.",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3680T1- FIRST FLOOR PLAN.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680T8%20%26%20T9%20%28SKY%20VILLA%29%20UPPER%20FLOOR%20PLAN.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ3680T8 & T9 (SKY VILLA) UPPER FLOOR PLAN.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680T3%20%26%20T5%20-%20FIRST%20FLOOR%20PLAN.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.466,
+0.228,
+0.819,
+0.781
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 0
+},
+{
+"box": [
+0.839,
+0.721,
+0.95,
+0.858
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK LARGE",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3680T3 & T5 - FIRST FLOOR PLAN.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680DRG-%2037%20-%20STAR%20VILLA.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.102,
+0.053,
+0.188,
+0.139
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.39,
+0.381,
+0.545,
+0.594
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.792,
+0.386,
+0.905,
+0.564
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3680DRG- 37 - STAR VILLA.pdf"
+}
+]
+},
+"s5084352": {
+"docs": [
+{
+"name": "Sanctioned Layout Plan (Of Entire Project)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ10096Submission%20Drawing%20guard%20%26%20meter%20room_001.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ10096Submission Drawing guard & meter room_001.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ10096TYPICAL%20FLOOR%20PLAN%20J1_K1_L1_001.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.397,
+0.642,
+0.503,
+0.783
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.877,
+0.767,
+0.986,
+0.945
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ10096TYPICAL FLOOR PLAN J1_K1_L1_001.pdf"
+}
+]
+},
+"s5084351": {
+"docs": [
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ11104floorplan3.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ11104floorplan3.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ11104floorplan1.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.073,
+0.546,
+0.203,
+0.685
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.412,
+0.736,
+0.522,
+0.898
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ11104floorplan1.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ11104floorplan.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ11104floorplan.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ11104floorplan2.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ11104floorplan2.pdf"
+}
+]
+},
+"s5010137": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ4358Floor%20Plans%20of%20All%20Types.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [
+{
+"box": [
+0.506,
+0.555,
+0.75,
+0.824
+],
+"bedrooms": [
+[
+12.467,
+21.325
+]
+],
+"read_a": [
+[
+12.467,
+21.325
+]
+],
+"read_b": [
+[
+12.467,
+21.325
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ4358Floor Plans of All Types.pdf"
+}
+]
+},
+"s5084350": {
+"docs": [
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ11153floorp1.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.629,
+0.255,
+0.725,
+0.341
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.822,
+0.703,
+0.962,
+0.921
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BED ROOM UNIT",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ11153floorp1.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ11153floorplan1.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.193,
+0.051,
+0.276,
+0.163
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.642,
+0.083,
+0.75,
+0.231
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.821,
+0.137,
+0.933,
+0.252
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.018,
+0.26,
+0.197,
+0.471
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.264,
+0.791,
+0.356,
+0.893
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ11153floorplan1.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ11153floorplan.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.504,
+0.069,
+0.884,
+0.416
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 6
+},
+{
+"box": [
+0.52,
+0.222,
+0.614,
+0.338
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.07,
+0.241,
+0.208,
+0.468
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.354,
+0.258,
+0.448,
+0.363
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ11153floorplan.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ11153floorplan4.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.208,
+0.056,
+0.3,
+0.173
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.648,
+0.116,
+0.796,
+0.264
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.012,
+0.267,
+0.186,
+0.487
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.232,
+0.55,
+0.533,
+0.823
+],
+"bedrooms": [],
+"read_a": [
+[
+11.68,
+18.176
+],
+[
+11.975,
+14.108
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 8
+},
+{
+"box": [
+0.809,
+0.713,
+0.968,
+0.939
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BED ROOM UNIT",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ11153floorplan4.pdf"
+}
+]
+},
+"s5028592": {
+"docs": [
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ91820-3BHK_T5_TYPICAL%20FLOOR.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.842,
+0.803,
+0.99,
+0.981
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ91820-3BHK_T5_TYPICAL FLOOR.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ91811-3BHK_T1_8_TYPICAL%20FLOOR.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.786,
+0.017,
+0.984,
+0.254
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.039,
+0.249,
+0.431,
+0.76
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 0
+},
+{
+"box": [
+0.425,
+0.254,
+0.777,
+0.751
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 0
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ91811-3BHK_T1_8_TYPICAL FLOOR.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ91829-2BHK-T2_3_4_6_7_TYP_FLOOR.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.025,
+0.179,
+0.428,
+0.717
+],
+"bedrooms": [],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 4
+},
+{
+"box": [
+0.845,
+0.795,
+0.987,
+0.955
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ91829-2BHK-T2_3_4_6_7_TYP_FLOOR.pdf"
+}
+]
+},
+"s5099639": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ15792Floor%20Plan.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.731,
+0.028,
+0.936,
+0.256
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "2B + 2T",
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.08,
+0.106,
+0.32,
+0.421
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.067,
+0.496,
+0.437,
+0.906
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 0
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [
+{
+"box": [
+0.712,
+0.016,
+0.944,
+0.362
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "2B + 2T",
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.085,
+0.425,
+0.499,
+0.882
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 0
+},
+{
+"box": [
+0.597,
+0.74,
+0.824,
+0.957
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "3B + 2T",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [
+{
+"box": [
+0.709,
+0.024,
+0.949,
+0.378
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "2B + 2T",
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.357,
+0.063,
+0.696,
+0.465
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 0
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.779,
+0.028,
+0.957,
+0.252
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.379,
+0.484,
+0.581,
+0.717
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.104,
+0.496,
+0.347,
+0.894
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 0
+},
+{
+"box": [
+0.712,
+0.5,
+0.955,
+0.874
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "3B + 2T (A)",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ15792Floor Plan.pdf"
+}
+]
+},
+"s5173105": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151300%20Sqyds%20Villa%20%28Type%201%29%20Ele%20%26%20Section.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ151300 Sqyds Villa (Type 1) Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151125%20Sqyds%20Villa%20%28Type%203%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.038,
+0.595,
+0.183,
+0.726
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.593,
+0.732,
+0.736,
+0.962
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.036,
+0.741,
+0.188,
+0.958
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.198,
+0.74,
+0.345,
+0.958
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151125 Sqyds Villa (Type 3)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151300%20Sqyds%20Villa%20%28Type%202%29%20Ele%20%26%20Section.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ151300 Sqyds Villa (Type 2) Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151300%20Sqyds%20Villa%20%28Type%203%29%20Ele%20%26%20Section.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ151300 Sqyds Villa (Type 3) Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151125%20Sqyds%20Villa%20%28Type%202%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.521,
+0.126,
+0.612,
+0.248
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.687,
+0.276,
+0.851,
+0.425
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.047,
+0.385,
+0.121,
+0.504
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.034,
+0.599,
+0.18,
+0.73
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.588,
+0.734,
+0.735,
+0.964
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.196,
+0.739,
+0.344,
+0.959
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.035,
+0.746,
+0.188,
+0.96
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151125 Sqyds Villa (Type 2)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151100%20Sqyds%20Villa%20%28Type%203%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.616,
+0.12,
+0.698,
+0.252
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.179,
+0.418,
+0.279,
+0.534
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.064,
+0.438,
+0.139,
+0.535
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.024,
+0.576,
+0.161,
+0.705
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.221,
+0.729,
+0.389,
+0.962
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.406,
+0.74,
+0.546,
+0.961
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.72,
+0.739,
+0.868,
+0.96
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.887,
+0.744,
+0.981,
+0.829
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.584,
+0.791,
+0.706,
+0.947
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151100 Sqyds Villa (Type 3)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151220%20Sqyds%20Villa%20%28Type%203%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.582,
+0.092,
+0.695,
+0.263
+],
+"bedrooms": [
+[
+10.007,
+13.041
+]
+],
+"read_a": [
+[
+10.007,
+13.041
+]
+],
+"read_b": [
+[
+10.007,
+13.041
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.327,
+0.588,
+0.591,
+0.976
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+},
+{
+"box": [
+0.887,
+0.6,
+0.986,
+0.702
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.02,
+0.799,
+0.177,
+0.963
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151220 Sqyds Villa (Type 3)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151125%20Sqyds%20Villa%20%28Type%201%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.881,
+0.039,
+0.983,
+0.176
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.524,
+0.128,
+0.614,
+0.253
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.03,
+0.602,
+0.176,
+0.736
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.39,
+0.734,
+0.56,
+0.965
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.592,
+0.734,
+0.731,
+0.965
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.037,
+0.741,
+0.11,
+0.86
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.198,
+0.74,
+0.337,
+0.961
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.038,
+0.746,
+0.19,
+0.962
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151125 Sqyds Villa (Type 1)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151220%20Sqyds%20Villa%20%28Type%202%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.178,
+0.528,
+0.305,
+0.665
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "VILLA V5 (220 SQ. YARD)",
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.739,
+0.55,
+0.86,
+0.65
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "VILLA V5 (220 SQ. YARD)",
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.888,
+0.594,
+0.986,
+0.695
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.336,
+0.671,
+0.602,
+0.976
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+},
+{
+"box": [
+0.027,
+0.8,
+0.187,
+0.964
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.198,
+0.848,
+0.265,
+0.946
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151220 Sqyds Villa (Type 2)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151100%20Sqyds%20Villa%20%28Type%201%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.064,
+0.359,
+0.134,
+0.46
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.76,
+0.483,
+0.865,
+0.57
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.039,
+0.583,
+0.17,
+0.706
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.223,
+0.73,
+0.391,
+0.961
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.071,
+0.74,
+0.2,
+0.953
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.408,
+0.737,
+0.542,
+0.962
+],
+"bedrooms": [],
+"read_a": [
+[
+8.202,
+10.171
+],
+[
+8.202,
+9.678
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.561,
+0.737,
+0.708,
+0.96
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.721,
+0.739,
+0.91,
+0.973
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.885,
+0.741,
+0.981,
+0.828
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151100 Sqyds Villa (Type 1)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151220%20Sqyds%20Villa%20%28Type%201%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.59,
+0.096,
+0.704,
+0.26
+],
+"bedrooms": [
+[
+10.007,
+13.041
+]
+],
+"read_a": [
+[
+10.007,
+13.041
+]
+],
+"read_b": [
+[
+10.007,
+13.041
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.177,
+0.525,
+0.306,
+0.663
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "VILLA V5",
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.339,
+0.672,
+0.59,
+0.976
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+},
+{
+"box": [
+0.885,
+0.739,
+0.979,
+0.82
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.749,
+0.797,
+0.847,
+0.959
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.017,
+0.807,
+0.159,
+0.964
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151220 Sqyds Villa (Type 1)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151100%20Sqyds%20Villa%20%28Type%202%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.473,
+0.121,
+0.575,
+0.293
+],
+"bedrooms": [
+[
+10.991,
+13.353
+]
+],
+"read_a": [
+[
+10.991,
+13.353
+]
+],
+"read_b": [
+[
+10.991,
+13.353
+]
+],
+"agree": 1,
+"bhk": 1,
+"unit_type": "unknown",
+"rooms_read": "all",
+"calls": 2
+},
+{
+"box": [
+0.063,
+0.365,
+0.134,
+0.478
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.082,
+0.44,
+0.156,
+0.539
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.025,
+0.576,
+0.165,
+0.704
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.07,
+0.713,
+0.206,
+0.936
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.225,
+0.712,
+0.391,
+0.942
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.411,
+0.718,
+0.545,
+0.941
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.563,
+0.72,
+0.71,
+0.939
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.73,
+0.715,
+0.869,
+0.922
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151100 Sqyds Villa (Type 2)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151300%20Sqyds%20%28Type%203%29%20Floor%20Plans.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.077,
+0.114,
+0.223,
+0.362
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.478,
+0.432,
+0.643,
+0.633
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.638,
+0.451,
+0.808,
+0.618
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.771,
+0.621,
+0.856,
+0.739
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.397,
+0.644,
+0.511,
+0.821
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.453,
+0.643,
+0.536,
+0.728
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.238,
+0.803,
+0.352,
+0.924
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151300 Sqyds (Type 3) Floor Plans.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151220%20Sqyds%20Villa%20%28Type%204%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.591,
+0.099,
+0.705,
+0.262
+],
+"bedrooms": [
+[
+10.007,
+13.041
+]
+],
+"read_a": [
+[
+10.007,
+13.041
+]
+],
+"read_b": [
+[
+10.007,
+13.041
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.319,
+0.579,
+0.449,
+0.694
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.179,
+0.59,
+0.316,
+0.729
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "VILLA V5 (220 SQ. YARD)",
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.885,
+0.604,
+0.973,
+0.73
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.328,
+0.675,
+0.591,
+0.976
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+},
+{
+"box": [
+0.02,
+0.729,
+0.177,
+0.965
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.78,
+0.836,
+0.876,
+0.974
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151220 Sqyds Villa (Type 4)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151220%20Sqyds%20Villa%20%28Type%205%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.569,
+0.105,
+0.678,
+0.272
+],
+"bedrooms": [
+[
+10.007,
+13.041
+]
+],
+"read_a": [
+[
+10.007,
+13.041
+]
+],
+"read_b": [
+[
+10.007,
+13.041
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.577,
+0.389,
+0.639,
+0.489
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.311,
+0.575,
+0.438,
+0.684
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.317,
+0.57,
+0.576,
+0.96
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+},
+{
+"box": [
+0.174,
+0.585,
+0.307,
+0.735
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "VILLA V5 (220 SQ. YARD)",
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.863,
+0.599,
+0.957,
+0.716
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.019,
+0.786,
+0.172,
+0.947
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.757,
+0.8,
+0.854,
+0.962
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.184,
+0.835,
+0.247,
+0.931
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151220 Sqyds Villa (Type 5)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151220%20Sqyds%20Villa%20%28Type%206%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.592,
+0.097,
+0.705,
+0.261
+],
+"bedrooms": [
+[
+10.007,
+13.041
+]
+],
+"read_a": [
+[
+10.007,
+13.041
+]
+],
+"read_b": [
+[
+10.007,
+13.041
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.319,
+0.582,
+0.452,
+0.694
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.341,
+0.575,
+0.593,
+0.977
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "VILLA V5 (220 SQ. YARD)",
+"rooms_read": "partial",
+"calls": 4
+},
+{
+"box": [
+0.179,
+0.587,
+0.316,
+0.73
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "VILLA V5 (220 SQ. YARD)",
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.89,
+0.602,
+0.98,
+0.718
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.592,
+0.608,
+0.868,
+0.848
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "220 SQ. YARD",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.877,
+0.716,
+0.979,
+0.831
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.019,
+0.73,
+0.177,
+0.966
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151220 Sqyds Villa (Type 6)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151300%20Sqyds%20Villa%20%28Type%202%29%20Floor%20Plans.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.105,
+0.182,
+0.217,
+0.321
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.447,
+0.433,
+0.636,
+0.716
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "null",
+"rooms_read": "partial",
+"calls": 4
+},
+{
+"box": [
+0.294,
+0.62,
+0.378,
+0.734
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.066,
+0.649,
+0.202,
+0.775
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.833,
+0.652,
+0.98,
+0.834
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151300 Sqyds Villa (Type 2) Floor Plans.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151300%20Sqyds%20Villa%20%28Type%201%29%20Floor%20Plans.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.466,
+0.449,
+0.643,
+0.748
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.632,
+0.465,
+0.803,
+0.643
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.258,
+0.818,
+0.353,
+0.907
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151300 Sqyds Villa (Type 1) Floor Plans.pdf"
+}
+]
+},
+"s5035695": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ5415Floor%20Plan%20of%20all%20types.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ5415Floor Plan of all types.pdf"
+}
+]
+},
+"s5168959": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ4716FLOOR%20PLANS%20OF%20ALL%20TYPES.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.815,
+0.869,
+0.995,
+0.984
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [
+{
+"box": [
+0.815,
+0.866,
+0.995,
+0.982
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [
+{
+"box": [
+0.007,
+0.866,
+0.135,
+0.981
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.824,
+0.869,
+0.995,
+0.982
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ4716FLOOR PLANS OF ALL TYPES.pdf"
+}
+]
+},
+"s5098295": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ2373suites%20typical%20floor%20plans.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.246,
+0.769,
+0.422,
+0.889
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.552,
+0.769,
+0.716,
+0.877
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.721,
+0.771,
+0.889,
+0.899
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ2373suites typical floor plans.pdf"
+}
+]
+},
+"s5104103": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151300%20Sqyds%20Villa%20%28Type%201%29%20Ele%20%26%20Section.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ151300 Sqyds Villa (Type 1) Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151125%20Sqyds%20Villa%20%28Type%202%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.521,
+0.126,
+0.612,
+0.248
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.687,
+0.276,
+0.851,
+0.425
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.047,
+0.385,
+0.121,
+0.504
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.034,
+0.599,
+0.18,
+0.73
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.588,
+0.734,
+0.735,
+0.964
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.196,
+0.739,
+0.344,
+0.959
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.035,
+0.746,
+0.188,
+0.96
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151125 Sqyds Villa (Type 2)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151125%20Sqyds%20Villa%20%28Type%203%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.038,
+0.595,
+0.183,
+0.726
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.593,
+0.732,
+0.736,
+0.962
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.036,
+0.741,
+0.188,
+0.958
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.198,
+0.74,
+0.345,
+0.958
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151125 Sqyds Villa (Type 3)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151300%20Sqyds%20Villa%20%28Type%203%29%20Ele%20%26%20Section.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ151300 Sqyds Villa (Type 3) Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151125%20Sqyds%20Villa%20%28Type%201%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.881,
+0.039,
+0.983,
+0.176
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.524,
+0.128,
+0.614,
+0.253
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.03,
+0.602,
+0.176,
+0.736
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.39,
+0.734,
+0.56,
+0.965
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.592,
+0.734,
+0.731,
+0.965
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.037,
+0.741,
+0.11,
+0.86
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.198,
+0.74,
+0.337,
+0.961
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.038,
+0.746,
+0.19,
+0.962
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151125 Sqyds Villa (Type 1)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151300%20Sqyds%20Villa%20%28Type%202%29%20Ele%20%26%20Section.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ151300 Sqyds Villa (Type 2) Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151220%20Sqyds%20Villa%20%28Type%201%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.59,
+0.096,
+0.704,
+0.26
+],
+"bedrooms": [
+[
+10.007,
+13.041
+]
+],
+"read_a": [
+[
+10.007,
+13.041
+]
+],
+"read_b": [
+[
+10.007,
+13.041
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.177,
+0.525,
+0.306,
+0.663
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "VILLA V5",
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.339,
+0.672,
+0.59,
+0.976
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+},
+{
+"box": [
+0.885,
+0.739,
+0.979,
+0.82
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.749,
+0.797,
+0.847,
+0.959
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.017,
+0.807,
+0.159,
+0.964
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151220 Sqyds Villa (Type 1)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151100%20Sqyds%20Villa%20%28Type%203%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.616,
+0.12,
+0.698,
+0.252
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.179,
+0.418,
+0.279,
+0.534
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.064,
+0.438,
+0.139,
+0.535
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.024,
+0.576,
+0.161,
+0.705
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.221,
+0.729,
+0.389,
+0.962
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.406,
+0.74,
+0.546,
+0.961
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.72,
+0.739,
+0.868,
+0.96
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.887,
+0.744,
+0.981,
+0.829
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.584,
+0.791,
+0.706,
+0.947
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151100 Sqyds Villa (Type 3)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151220%20Sqyds%20Villa%20%28Type%203%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.582,
+0.092,
+0.695,
+0.263
+],
+"bedrooms": [
+[
+10.007,
+13.041
+]
+],
+"read_a": [
+[
+10.007,
+13.041
+]
+],
+"read_b": [
+[
+10.007,
+13.041
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.327,
+0.588,
+0.591,
+0.976
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+},
+{
+"box": [
+0.887,
+0.6,
+0.986,
+0.702
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.02,
+0.799,
+0.177,
+0.963
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151220 Sqyds Villa (Type 3)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151100%20Sqyds%20Villa%20%28Type%202%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.473,
+0.121,
+0.575,
+0.293
+],
+"bedrooms": [
+[
+10.991,
+13.353
+]
+],
+"read_a": [
+[
+10.991,
+13.353
+]
+],
+"read_b": [
+[
+10.991,
+13.353
+]
+],
+"agree": 1,
+"bhk": 1,
+"unit_type": "unknown",
+"rooms_read": "all",
+"calls": 2
+},
+{
+"box": [
+0.063,
+0.365,
+0.134,
+0.478
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.082,
+0.44,
+0.156,
+0.539
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.025,
+0.576,
+0.165,
+0.704
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.07,
+0.713,
+0.206,
+0.936
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.225,
+0.712,
+0.391,
+0.942
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.411,
+0.718,
+0.545,
+0.941
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.563,
+0.72,
+0.71,
+0.939
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.73,
+0.715,
+0.869,
+0.922
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151100 Sqyds Villa (Type 2)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151100%20Sqyds%20Villa%20%28Type%201%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.064,
+0.359,
+0.134,
+0.46
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.76,
+0.483,
+0.865,
+0.57
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.039,
+0.583,
+0.17,
+0.706
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.223,
+0.73,
+0.391,
+0.961
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.071,
+0.74,
+0.2,
+0.953
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.408,
+0.737,
+0.542,
+0.962
+],
+"bedrooms": [],
+"read_a": [
+[
+8.202,
+10.171
+],
+[
+8.202,
+9.678
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.561,
+0.737,
+0.708,
+0.96
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.721,
+0.739,
+0.91,
+0.973
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.885,
+0.741,
+0.981,
+0.828
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151100 Sqyds Villa (Type 1)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151220%20Sqyds%20Villa%20%28Type%202%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.178,
+0.528,
+0.305,
+0.665
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "VILLA V5 (220 SQ. YARD)",
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.739,
+0.55,
+0.86,
+0.65
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "VILLA V5 (220 SQ. YARD)",
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.888,
+0.594,
+0.986,
+0.695
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.336,
+0.671,
+0.602,
+0.976
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+},
+{
+"box": [
+0.027,
+0.8,
+0.187,
+0.964
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.198,
+0.848,
+0.265,
+0.946
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151220 Sqyds Villa (Type 2)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151220%20Sqyds%20Villa%20%28Type%204%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.591,
+0.099,
+0.705,
+0.262
+],
+"bedrooms": [
+[
+10.007,
+13.041
+]
+],
+"read_a": [
+[
+10.007,
+13.041
+]
+],
+"read_b": [
+[
+10.007,
+13.041
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.319,
+0.579,
+0.449,
+0.694
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.179,
+0.59,
+0.316,
+0.729
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "VILLA V5 (220 SQ. YARD)",
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.885,
+0.604,
+0.973,
+0.73
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.328,
+0.675,
+0.591,
+0.976
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+},
+{
+"box": [
+0.02,
+0.729,
+0.177,
+0.965
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.78,
+0.836,
+0.876,
+0.974
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151220 Sqyds Villa (Type 4)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151300%20Sqyds%20%28Type%203%29%20Floor%20Plans.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.077,
+0.114,
+0.223,
+0.362
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.478,
+0.432,
+0.643,
+0.633
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.638,
+0.451,
+0.808,
+0.618
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.771,
+0.621,
+0.856,
+0.739
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.397,
+0.644,
+0.511,
+0.821
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.453,
+0.643,
+0.536,
+0.728
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.238,
+0.803,
+0.352,
+0.924
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151300 Sqyds (Type 3) Floor Plans.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151220%20Sqyds%20Villa%20%28Type%205%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.569,
+0.105,
+0.678,
+0.272
+],
+"bedrooms": [
+[
+10.007,
+13.041
+]
+],
+"read_a": [
+[
+10.007,
+13.041
+]
+],
+"read_b": [
+[
+10.007,
+13.041
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.577,
+0.389,
+0.639,
+0.489
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.311,
+0.575,
+0.438,
+0.684
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.317,
+0.57,
+0.576,
+0.96
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+},
+{
+"box": [
+0.174,
+0.585,
+0.307,
+0.735
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "VILLA V5 (220 SQ. YARD)",
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.863,
+0.599,
+0.957,
+0.716
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.019,
+0.786,
+0.172,
+0.947
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.757,
+0.8,
+0.854,
+0.962
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.184,
+0.835,
+0.247,
+0.931
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151220 Sqyds Villa (Type 5)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151300%20Sqyds%20Villa%20%28Type%202%29%20Floor%20Plans.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.105,
+0.182,
+0.217,
+0.321
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.447,
+0.433,
+0.636,
+0.716
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "null",
+"rooms_read": "partial",
+"calls": 4
+},
+{
+"box": [
+0.294,
+0.62,
+0.378,
+0.734
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.066,
+0.649,
+0.202,
+0.775
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.833,
+0.652,
+0.98,
+0.834
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151300 Sqyds Villa (Type 2) Floor Plans.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151300%20Sqyds%20Villa%20%28Type%201%29%20Floor%20Plans.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.466,
+0.449,
+0.643,
+0.748
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.632,
+0.465,
+0.803,
+0.643
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.258,
+0.818,
+0.353,
+0.907
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151300 Sqyds Villa (Type 1) Floor Plans.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ151220%20Sqyds%20Villa%20%28Type%206%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.592,
+0.097,
+0.705,
+0.261
+],
+"bedrooms": [
+[
+10.007,
+13.041
+]
+],
+"read_a": [
+[
+10.007,
+13.041
+]
+],
+"read_b": [
+[
+10.007,
+13.041
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.319,
+0.582,
+0.452,
+0.694
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.341,
+0.575,
+0.593,
+0.977
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "VILLA V5 (220 SQ. YARD)",
+"rooms_read": "partial",
+"calls": 4
+},
+{
+"box": [
+0.179,
+0.587,
+0.316,
+0.73
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "VILLA V5 (220 SQ. YARD)",
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.89,
+0.602,
+0.98,
+0.718
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.592,
+0.608,
+0.868,
+0.848
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "220 SQ. YARD",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.877,
+0.716,
+0.979,
+0.831
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.019,
+0.73,
+0.177,
+0.966
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ151220 Sqyds Villa (Type 6)Plans_ Ele & Section.pdf"
+}
+]
+},
+"s5104457": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ5436Floor%20Plan%20of%20all%20Types.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ5436Floor Plan of all Types.pdf"
+}
+]
+},
+"s5103417": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ2126180%20Sqyds%20Villa%20%28Type%201%29Ele%20%26%20Section.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ2126180 Sqyds Villa (Type 1)Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ2126180%20Sqyds%20Villa%20%28Type%202%29Ele%20%26%20Section.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ2126180 Sqyds Villa (Type 2)Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ2126180%20Sqyds%20Villa%20%28Type%203%29Ele%20%26%20Section.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ2126180 Sqyds Villa (Type 3)Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ2126180%20Sqyds%20Villa%20%28Type%205%29Ele%20%26%20Section.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ2126180 Sqyds Villa (Type 5)Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ2126180%20Sqyds%20Villa%20%28Type%204%29Ele%20%26%20Section.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ2126180 Sqyds Villa (Type 4)Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ2126180%20Sqyds%20Villa%20%28Type%206%29Ele%20%26%20Section.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ2126180 Sqyds Villa (Type 6)Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ2126300%20Sqyds%20Villa%20%28Type%201%29%20Ele%20%26%20Section.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ2126300 Sqyds Villa (Type 1) Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ2126300%20Sqyds%20Villa%20%28Type%202%29%20Ele%20%26%20Section.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ2126300 Sqyds Villa (Type 2) Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ2126180%20Sqyds%20Villa%20%28Type%20%29Floor%20Plans.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.035,
+0.074,
+0.156,
+0.276
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.865,
+0.084,
+0.957,
+0.197
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.505,
+0.646,
+0.606,
+0.729
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ2126180 Sqyds Villa (Type )Floor Plans.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ2126300%20Sqyds%20Villa%20%28Type%203%29%20Ele%20%26%20Section.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ2126300 Sqyds Villa (Type 3) Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ2126180%20Sqyds%20Villa%20%28Type%204%29Floor%20Plans.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.03,
+0.093,
+0.162,
+0.296
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.392,
+0.876,
+0.491,
+0.968
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ2126180 Sqyds Villa (Type 4)Floor Plans.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ2126180%20Sqyds%20Villa%20%28Type%201%29Floor%20Plans.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.038,
+0.102,
+0.162,
+0.294
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.539,
+0.223,
+0.621,
+0.296
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.54,
+0.654,
+0.632,
+0.736
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.391,
+0.859,
+0.487,
+0.938
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ2126180 Sqyds Villa (Type 1)Floor Plans.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ2126180%20Sqyds%20Villa%20%28Type%202%29Floor%20Plans.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.87,
+0.039,
+0.969,
+0.122
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.548,
+0.69,
+0.639,
+0.786
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.887,
+0.742,
+0.981,
+0.828
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.395,
+0.885,
+0.491,
+0.963
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ2126180 Sqyds Villa (Type 2)Floor Plans.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ2126180%20Sqyds%20Villa%20%28Type%203%29Floor%20Plans.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.858,
+0.042,
+0.983,
+0.156
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.038,
+0.114,
+0.154,
+0.305
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.782,
+0.255,
+0.93,
+0.427
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.543,
+0.669,
+0.634,
+0.765
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ2126180 Sqyds Villa (Type 3)Floor Plans.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ2126180%20Sqyds%20Villa%20%28Type%206%29Plans.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.881,
+0.044,
+0.98,
+0.163
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.882,
+0.744,
+0.975,
+0.834
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.355,
+0.779,
+0.46,
+0.869
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ2126180 Sqyds Villa (Type 6)Plans.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ2126220%20Sqyds%20Villa%20%28Type%203%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.582,
+0.092,
+0.695,
+0.263
+],
+"bedrooms": [
+[
+10.007,
+13.041
+]
+],
+"read_a": [
+[
+10.007,
+13.041
+]
+],
+"read_b": [
+[
+10.007,
+13.041
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.327,
+0.588,
+0.591,
+0.976
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+},
+{
+"box": [
+0.887,
+0.6,
+0.986,
+0.702
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.02,
+0.799,
+0.177,
+0.963
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ2126220 Sqyds Villa (Type 3)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ2126220%20Sqyds%20Villa%20%28Type%201%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.59,
+0.096,
+0.704,
+0.26
+],
+"bedrooms": [
+[
+10.007,
+13.041
+]
+],
+"read_a": [
+[
+10.007,
+13.041
+]
+],
+"read_b": [
+[
+10.007,
+13.041
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.177,
+0.525,
+0.306,
+0.663
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "VILLA V5",
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.339,
+0.672,
+0.59,
+0.976
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+},
+{
+"box": [
+0.885,
+0.739,
+0.979,
+0.82
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.749,
+0.797,
+0.847,
+0.959
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.017,
+0.807,
+0.159,
+0.964
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ2126220 Sqyds Villa (Type 1)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ2126220%20Sqyds%20Villa%20%28Type%202%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.178,
+0.528,
+0.305,
+0.665
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "VILLA V5 (220 SQ. YARD)",
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.739,
+0.55,
+0.86,
+0.65
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "VILLA V5 (220 SQ. YARD)",
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.888,
+0.594,
+0.986,
+0.695
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.336,
+0.671,
+0.602,
+0.976
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+},
+{
+"box": [
+0.027,
+0.8,
+0.187,
+0.964
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.198,
+0.848,
+0.265,
+0.946
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ2126220 Sqyds Villa (Type 2)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ2126300%20Sqyds%20Villa%20%28Type%202%29%20Floor%20Plans.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.105,
+0.182,
+0.217,
+0.321
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.447,
+0.433,
+0.636,
+0.716
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "null",
+"rooms_read": "partial",
+"calls": 4
+},
+{
+"box": [
+0.294,
+0.62,
+0.378,
+0.734
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.066,
+0.649,
+0.202,
+0.775
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.833,
+0.652,
+0.98,
+0.834
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ2126300 Sqyds Villa (Type 2) Floor Plans.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ2126300%20Sqyds%20Villa%20%28Type%201%29%20Floor%20Plans.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.466,
+0.449,
+0.643,
+0.748
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.632,
+0.465,
+0.803,
+0.643
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.258,
+0.818,
+0.353,
+0.907
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ2126300 Sqyds Villa (Type 1) Floor Plans.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ2126220%20Sqyds%20Villa%20%28Type%205%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.569,
+0.105,
+0.678,
+0.272
+],
+"bedrooms": [
+[
+10.007,
+13.041
+]
+],
+"read_a": [
+[
+10.007,
+13.041
+]
+],
+"read_b": [
+[
+10.007,
+13.041
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.577,
+0.389,
+0.639,
+0.489
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.311,
+0.575,
+0.438,
+0.684
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.317,
+0.57,
+0.576,
+0.96
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+},
+{
+"box": [
+0.174,
+0.585,
+0.307,
+0.735
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "VILLA V5 (220 SQ. YARD)",
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.863,
+0.599,
+0.957,
+0.716
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.019,
+0.786,
+0.172,
+0.947
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.757,
+0.8,
+0.854,
+0.962
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.184,
+0.835,
+0.247,
+0.931
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ2126220 Sqyds Villa (Type 5)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ2126300%20Sqyds%20%28Type%203%29%20Floor%20Plans.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.077,
+0.114,
+0.223,
+0.362
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.478,
+0.432,
+0.643,
+0.633
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.638,
+0.451,
+0.808,
+0.618
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.771,
+0.621,
+0.856,
+0.739
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.397,
+0.644,
+0.511,
+0.821
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.453,
+0.643,
+0.536,
+0.728
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.238,
+0.803,
+0.352,
+0.924
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ2126300 Sqyds (Type 3) Floor Plans.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ2126220%20Sqyds%20Villa%20%28Type%204%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.591,
+0.099,
+0.705,
+0.262
+],
+"bedrooms": [
+[
+10.007,
+13.041
+]
+],
+"read_a": [
+[
+10.007,
+13.041
+]
+],
+"read_b": [
+[
+10.007,
+13.041
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.319,
+0.579,
+0.449,
+0.694
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.179,
+0.59,
+0.316,
+0.729
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "VILLA V5 (220 SQ. YARD)",
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.885,
+0.604,
+0.973,
+0.73
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.328,
+0.675,
+0.591,
+0.976
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+},
+{
+"box": [
+0.02,
+0.729,
+0.177,
+0.965
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.78,
+0.836,
+0.876,
+0.974
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ2126220 Sqyds Villa (Type 4)Plans_ Ele & Section.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ2126220%20Sqyds%20Villa%20%28Type%206%29Plans_%20Ele%20%26%20Section.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.592,
+0.097,
+0.705,
+0.261
+],
+"bedrooms": [
+[
+10.007,
+13.041
+]
+],
+"read_a": [
+[
+10.007,
+13.041
+]
+],
+"read_b": [
+[
+10.007,
+13.041
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.319,
+0.582,
+0.452,
+0.694
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.341,
+0.575,
+0.593,
+0.977
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "VILLA V5 (220 SQ. YARD)",
+"rooms_read": "partial",
+"calls": 4
+},
+{
+"box": [
+0.179,
+0.587,
+0.316,
+0.73
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "VILLA V5 (220 SQ. YARD)",
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.89,
+0.602,
+0.98,
+0.718
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.592,
+0.608,
+0.868,
+0.848
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "220 SQ. YARD",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.877,
+0.716,
+0.979,
+0.831
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.019,
+0.73,
+0.177,
+0.966
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ2126220 Sqyds Villa (Type 6)Plans_ Ele & Section.pdf"
+}
+]
+},
+"s5439259": {
+"docs": [
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ7722Floor%20Plan%20T-5.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.841,
+0.074,
+0.975,
+0.211
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.008,
+0.63,
+0.165,
+0.76
+],
+"bedrooms": [
+[
+9.843,
+11.811
+]
+],
+"read_a": [
+[
+9.843,
+11.811
+]
+],
+"read_b": [
+[
+9.843,
+11.811
+]
+],
+"agree": 1,
+"bhk": 1,
+"unit_type": "TYPE-2+S",
+"rooms_read": "all",
+"calls": 2
+},
+{
+"box": [
+0.36,
+0.634,
+0.49,
+0.822
+],
+"bedrooms": [
+[
+10.007,
+13.32
+]
+],
+"read_a": [
+[
+10.007,
+13.32
+]
+],
+"read_b": [
+[
+10.007,
+13.32
+]
+],
+"agree": 1,
+"bhk": 1,
+"unit_type": "TYPE-3A",
+"rooms_read": "all",
+"calls": 2
+},
+{
+"box": [
+0.496,
+0.629,
+0.628,
+0.82
+],
+"bedrooms": [
+[
+10.827,
+11.811
+],
+[
+10.827,
+13.78
+]
+],
+"read_a": [
+[
+10.827,
+13.78
+],
+[
+10.827,
+11.811
+]
+],
+"read_b": [
+[
+10.827,
+13.78
+],
+[
+10.827,
+11.811
+]
+],
+"agree": 2,
+"bhk": 2,
+"unit_type": "TYPE-3B",
+"rooms_read": "all",
+"calls": 2
+},
+{
+"box": [
+0.175,
+0.649,
+0.33,
+0.777
+],
+"bedrooms": [
+[
+9.843,
+14.764
+]
+],
+"read_a": [
+[
+9.843,
+14.764
+]
+],
+"read_b": [
+[
+9.843,
+14.764
+]
+],
+"agree": 1,
+"bhk": 1,
+"unit_type": "TYPE-3C",
+"rooms_read": "all",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ7722Floor Plan T-5.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ7722Floor%20Plan%20T-4.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.827,
+0.085,
+0.948,
+0.21
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.008,
+0.636,
+0.156,
+0.831
+],
+"bedrooms": [],
+"read_a": [
+[
+10.827,
+14.764
+],
+[
+10.827,
+11.811
+],
+[
+10.827,
+12.795
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "TYPE-4A",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ7722Floor Plan T-4.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ7722Floor%20Plan%20T-1.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.83,
+0.074,
+0.972,
+0.207
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.569,
+0.17,
+0.727,
+0.393
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.554,
+0.501,
+0.693,
+0.618
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ7722Floor Plan T-1.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ7722Floor%20Plan-T-3.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.849,
+0.072,
+0.973,
+0.208
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.539,
+0.671,
+0.614,
+0.778
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.379,
+0.687,
+0.505,
+0.823
+],
+"bedrooms": [
+[
+10.007,
+10.335
+],
+[
+10.991,
+14.009
+]
+],
+"read_a": [
+[
+10.991,
+14.009
+],
+[
+10.007,
+10.335
+]
+],
+"read_b": [
+[
+10.991,
+14.009
+],
+[
+10.007,
+10.335
+]
+],
+"agree": 2,
+"bhk": 2,
+"unit_type": "TYPE-2",
+"rooms_read": "all",
+"calls": 2
+},
+{
+"box": [
+0.129,
+0.731,
+0.238,
+0.915
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.705,
+0.829,
+0.773,
+0.918
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ7722Floor Plan-T-3.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ7722Floor%20Plan-T-2.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.84,
+0.083,
+0.971,
+0.208
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.295,
+0.606,
+0.455,
+0.831
+],
+"bedrooms": [
+[
+8.005,
+10.007
+],
+[
+10.991,
+17.382
+]
+],
+"read_a": [
+[
+8.005,
+10.007
+],
+[
+10.991,
+17.382
+]
+],
+"read_b": [
+[
+8.005,
+10.007
+],
+[
+10.991,
+17.382
+]
+],
+"agree": 2,
+"bhk": 2,
+"unit_type": "TYPE-4",
+"rooms_read": "all",
+"calls": 2
+},
+{
+"box": [
+0.517,
+0.63,
+0.596,
+0.733
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ7722Floor Plan-T-2.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ7722Typical%20Floor%20Plan%20T-2.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.833,
+0.072,
+0.971,
+0.206
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.687,
+0.134,
+0.76,
+0.216
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.526,
+0.43,
+0.658,
+0.55
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.544,
+0.64,
+0.771,
+0.878
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.85,
+0.848,
+0.934,
+0.958
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ7722Typical Floor Plan T-2.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ7722T%20plan%20floor%201%2C2%2C3%20of%20T-4.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.828,
+0.074,
+0.973,
+0.21
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.604,
+0.315,
+0.693,
+0.396
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.162,
+0.614,
+0.396,
+0.955
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ7722T plan floor 1,2,3 of T-4.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ7722Floor%20Plan%20T-1-I.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.816,
+0.083,
+0.972,
+0.209
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.574,
+0.63,
+0.651,
+0.729
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.007,
+0.639,
+0.138,
+0.764
+],
+"bedrooms": [
+[
+10.007,
+12.008
+]
+],
+"read_a": [
+[
+10.007,
+12.008
+]
+],
+"read_b": [
+[
+10.007,
+12.008
+]
+],
+"agree": 1,
+"bhk": 1,
+"unit_type": "TYPE-3",
+"rooms_read": "all",
+"calls": 2
+},
+{
+"box": [
+0.155,
+0.636,
+0.316,
+0.845
+],
+"bedrooms": [
+[
+10.991,
+16.01
+],
+[
+11.942,
+12.008
+]
+],
+"read_a": [
+[
+10.991,
+12.008
+],
+[
+12.008,
+12.008
+],
+[
+10.991,
+16.01
+]
+],
+"read_b": [
+[
+10.991,
+16.01
+],
+[
+11.942,
+12.008
+]
+],
+"agree": 2,
+"bhk": null,
+"unit_type": "TYPE-3+",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ7722Floor Plan T-1-I.pdf"
+}
+]
+},
+"s5436361": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ5447FLOOR%20PLANS%20OF%20ALL%20TYPE.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ5447FLOOR PLANS OF ALL TYPE.pdf"
+}
+]
+},
+"s5072784": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ741614%20TYPICAL%20SECTION%20AT-1-1%28TOWER%20A1%2CA2%2CA4%26A5%29.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ741614 TYPICAL SECTION AT-1-1(TOWER A1,A2,A4&A5).pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ741620%20TYPICAL%20SECTION-3-3%20%28TOWER-B1%29%20%26%20TYPICAL%20SECTIONS%20AT-3-3%20%28TOWER%20B2%2CB3%26%20B4%29.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ741620 TYPICAL SECTION-3-3 (TOWER-B1) & TYPICAL SECTIONS AT-3-3 (TOWER B2,B3& B4).pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ741615%20GROUND%20%26%20TYPICAL%20FLOOR%20PLAN%28AREA%20CALCULATIONS%20TOWER%20-A3%29.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.211,
+0.015,
+0.447,
+0.201
+],
+"bedrooms": [],
+"read_a": [
+[
+9.4,
+11.286
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 6
+},
+{
+"box": [
+0.604,
+0.547,
+0.724,
+0.637
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.76,
+0.638,
+0.893,
+0.805
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.627,
+0.735,
+0.722,
+0.799
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 4,
+"unit_type": "4 BHK",
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.761,
+0.815,
+0.891,
+0.958
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.225,
+0.886,
+0.34,
+0.961
+],
+"bedrooms": [
+[
+9.793,
+10.81
+],
+[
+9.793,
+11.286
+],
+[
+10.121,
+12.91
+]
+],
+"read_a": [
+[
+10.121,
+12.91
+],
+[
+9.793,
+10.81
+],
+[
+9.793,
+11.286
+]
+],
+"read_b": [
+[
+10.121,
+12.91
+],
+[
+9.793,
+10.81
+],
+[
+9.793,
+11.286
+]
+],
+"agree": 3,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "all",
+"calls": 2
+},
+{
+"box": [
+0.086,
+0.914,
+0.203,
+0.985
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ741615 GROUND & TYPICAL FLOOR PLAN(AREA CALCULATIONS TOWER -A3).pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ741618%20GROUND%20%26%20TYPICAL%20FLOOR%20PLAN%20AREA%20CALCULATIONS%20%29B-1.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.612,
+0.024,
+0.736,
+0.112
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.102,
+0.277,
+0.402,
+0.46
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.686,
+0.462,
+0.82,
+0.565
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.684,
+0.576,
+0.817,
+0.682
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.545,
+0.653,
+0.62,
+0.741
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.681,
+0.724,
+0.805,
+0.833
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.499,
+0.842,
+0.633,
+0.969
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.756,
+0.857,
+0.891,
+0.969
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ741618 GROUND & TYPICAL FLOOR PLAN AREA CALCULATIONS )B-1.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ741610%20GROUND%20%26%20TYPICAL%20FLOOR%20PLAN%20%28AREA%20CALCULATIONS%20TOWER%20A-1%2CA2%2CA4%26%20A5%29.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.07,
+0.013,
+0.329,
+0.262
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 4
+},
+{
+"box": [
+0.339,
+0.125,
+0.435,
+0.208
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.663,
+0.116,
+0.754,
+0.189
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.663,
+0.213,
+0.755,
+0.282
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.559,
+0.216,
+0.65,
+0.285
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.654,
+0.312,
+0.894,
+0.466
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.599,
+0.571,
+0.85,
+0.723
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "null",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.623,
+0.744,
+0.712,
+0.814
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK (TYPE-B)",
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.6,
+0.826,
+0.731,
+0.951
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.736,
+0.846,
+0.85,
+0.978
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ741610 GROUND & TYPICAL FLOOR PLAN (AREA CALCULATIONS TOWER A-1,A2,A4& A5).pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ741617%20GROUND%20%26%20TYPICAL%20FLOOR%20PLAN%20%28AREA%20CALCULATIONS%20%28TOWER%20B-2%2C%20B-3%2C...%29.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.401,
+0.019,
+0.582,
+0.131
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.592,
+0.019,
+0.873,
+0.211
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+},
+{
+"box": [
+0.426,
+0.454,
+0.579,
+0.548
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.79,
+0.449,
+0.894,
+0.524
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.681,
+0.53,
+0.813,
+0.64
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.512,
+0.625,
+0.669,
+0.81
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 0
+},
+{
+"box": [
+0.681,
+0.642,
+0.814,
+0.741
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.407,
+0.696,
+0.507,
+0.771
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "ONE PENT HOUSE",
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.683,
+0.754,
+0.806,
+0.855
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.521,
+0.839,
+0.643,
+0.957
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.766,
+0.876,
+0.865,
+0.964
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ741617 GROUND & TYPICAL FLOOR PLAN (AREA CALCULATIONS (TOWER B-2, B-3,...).pdf"
+}
+]
+},
+"s5000897": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ88368...%20Tower%20A%20%26%20B%20-%20Floor%20Plans.pdf",
+"status": "not a pdf",
+"pages": [],
+"file": "PRJ88368... Tower A & B - Floor Plans.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ88368...%20Tower%20C%20-%20Floor%20Plans.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.359,
+0.0,
+0.677,
+0.536
+],
+"bedrooms": [],
+"read_a": [
+[
+10.5,
+12.0
+],
+[
+12.0,
+14.0
+],
+[
+10.0,
+12.0
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.672,
+0.065,
+0.97,
+0.536
+],
+"bedrooms": [],
+"read_a": [
+[
+12.0,
+12.0
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ88368... Tower C - Floor Plans.pdf"
+}
+]
+},
+"s5070789": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ4182PLAN-TA-GR%20FLOOR-Model.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ4182PLAN-TA-GR FLOOR-Model.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ4182TOWER-A-SECOND%20FLOOR%20PLAN.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ4182TOWER-A-SECOND FLOOR PLAN.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ4182TOWER-A-TYPICAL%20FLOOR.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ4182TOWER-A-TYPICAL FLOOR.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ4182TOWER%20D%20%28GR%20FLOOR%29-Model.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ4182TOWER D (GR FLOOR)-Model.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ4182TOWER-D-TYP%20FLOOR.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ4182TOWER-D-TYP FLOOR.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ4182tower_E_%20R5%20%28GR%20FLOOR%29-Model.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ4182tower_E_ R5 (GR FLOOR)-Model.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ4182TOWER-E%20%28TYP.FLOOR%29.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ4182TOWER-E (TYP.FLOOR).pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ4182TF%20-%20TYP%20FLOOR.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ4182TF - TYP FLOOR.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ4182TOWER-F%20%28GROUND%20FLOOR%29.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ4182TOWER-F (GROUND FLOOR).pdf"
+}
+]
+},
+"s5223671": {
+"docs": [
+{
+"name": "Sanctioned Layout Plan (Of Entire Project)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ15652GROUND%20FLOOR%20PLAN.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ15652GROUND FLOOR PLAN.pdf"
+},
+{
+"name": "Sanctioned Layout Plan (Of Entire Project)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ15652FIRST%20FLOOR%20PLAN.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.801,
+0.683,
+0.909,
+0.825
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ15652FIRST FLOOR PLAN.pdf"
+},
+{
+"name": "Sanctioned Layout Plan (Of Entire Project)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ15652LOWER%20GROUND%20FLOOR.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.767,
+0.597,
+0.862,
+0.693
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.766,
+0.694,
+0.866,
+0.852
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ15652LOWER GROUND FLOOR.pdf"
+},
+{
+"name": "Sanctioned Layout Plan (Of Entire Project)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ15652FIFTH%20FLOOR%20PLAN.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.778,
+0.061,
+0.865,
+0.192
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.216,
+0.526,
+0.324,
+0.639
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ15652FIFTH FLOOR PLAN.pdf"
+},
+{
+"name": "Sanctioned Layout Plan (Of Entire Project)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ15652THIRD%20FLOOR%20PLAN.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.775,
+0.692,
+0.876,
+0.808
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.778,
+0.843,
+0.887,
+0.959
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ15652THIRD FLOOR PLAN.pdf"
+},
+{
+"name": "Sanctioned Layout Plan (Of Entire Project)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ15652SIXTH%20FLOOR%20PLAN.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.298,
+0.496,
+0.497,
+0.68
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.414,
+0.687,
+0.498,
+0.782
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.795,
+0.746,
+0.895,
+0.883
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ15652SIXTH FLOOR PLAN.pdf"
+},
+{
+"name": "Sanctioned Layout Plan (Of Entire Project)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ15652FIFTEENTH%20FLOOR%20-%20MULTIPURPOSE%20AREA.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.8,
+0.029,
+0.887,
+0.162
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ15652FIFTEENTH FLOOR - MULTIPURPOSE AREA.pdf"
+},
+{
+"name": "Sanctioned Layout Plan (Of Entire Project)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ15652FOURTH%20FLOOR%20PLAN.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.025,
+0.03,
+0.174,
+0.256
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.701,
+0.036,
+0.888,
+0.333
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+},
+{
+"box": [
+0.434,
+0.774,
+0.505,
+0.86
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ15652FOURTH FLOOR PLAN.pdf"
+},
+{
+"name": "Sanctioned Layout Plan (Of Entire Project)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ156528TH%20FLOOR%20-%20TYPICAL%20FLOOR%20PLAN.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.78,
+0.061,
+0.883,
+0.23
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.075,
+0.082,
+0.33,
+0.436
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 3
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ156528TH FLOOR - TYPICAL FLOOR PLAN.pdf"
+},
+{
+"name": "Sanctioned Layout Plan (Of Entire Project)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ15652SECOND%20FLOOR%20PLAN.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.695,
+0.011,
+0.91,
+0.34
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 3
+},
+{
+"box": [
+0.043,
+0.06,
+0.372,
+0.414
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 0
+},
+{
+"box": [
+0.806,
+0.74,
+0.888,
+0.83
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ15652SECOND FLOOR PLAN.pdf"
+}
+]
+},
+"s5009835": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3606Floor%20Plan%20Studio.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.134,
+0.307,
+0.88,
+0.962
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [
+{
+"box": [
+0.412,
+0.144,
+0.576,
+0.26
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3606Floor Plan Studio.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3606Floor%20Plan%20Residential.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.071,
+0.378,
+0.939,
+0.927
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3606Floor Plan Residential.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3606Greenotel%20Tower%20Plan.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.019,
+0.073,
+0.524,
+0.705
+],
+"bedrooms": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.991,
+11.811
+]
+],
+"agree": 2,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3606Greenotel Tower Plan.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3606Iris%20%26%20caspia%20Tower%20Plan.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 2,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.491,
+0.0,
+0.962,
+0.56
+],
+"bedrooms": [],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3606Iris & caspia Tower Plan.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3606Betel%20%26%20Tulip%20Tower%20Plan.pdf",
+"status": "read",
+"pages": [
+{
+"page": 3,
+"flats": [
+{
+"box": [
+0.382,
+0.0,
+0.948,
+0.647
+],
+"bedrooms": [],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.014,
+0.553,
+0.42,
+1.0
+],
+"bedrooms": [],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 2,
+"unit_type": "2 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.396,
+0.0,
+0.953,
+0.636
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 0
+},
+{
+"box": [
+0.561,
+0.527,
+0.948,
+1.0
+],
+"bedrooms": [
+[
+10.007,
+11.811
+]
+],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [
+[
+10.007,
+11.811
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3606Betel & Tulip Tower Plan.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3606Oakwood%20Tower%20Plan.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 2,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 0
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3606Oakwood Tower Plan.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3606Lotus%20%26%20Orchid%20Tower%20Plan.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.472,
+0.018,
+0.958,
+0.607
+],
+"bedrooms": [],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.467,
+0.0,
+0.967,
+0.607
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 0
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3606Lotus & Orchid Tower Plan.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3606Rosewood%20Tower%20Plan.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 3
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 3
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [
+{
+"box": [
+0.019,
+0.607,
+0.358,
+1.0
+],
+"bedrooms": [],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3606Rosewood Tower Plan.pdf"
+}
+]
+},
+"s5021487": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3606Floor%20Plan%20Studio.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.134,
+0.307,
+0.88,
+0.962
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [
+{
+"box": [
+0.412,
+0.144,
+0.576,
+0.26
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3606Floor Plan Studio.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3606Floor%20Plan%20Residential.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.071,
+0.378,
+0.939,
+0.927
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3606Floor Plan Residential.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3606Iris%20%26%20caspia%20Tower%20Plan.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 2,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.491,
+0.0,
+0.962,
+0.56
+],
+"bedrooms": [],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3606Iris & caspia Tower Plan.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3606Greenotel%20Tower%20Plan.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.019,
+0.073,
+0.524,
+0.705
+],
+"bedrooms": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.991,
+11.811
+]
+],
+"agree": 2,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3606Greenotel Tower Plan.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3606Betel%20%26%20Tulip%20Tower%20Plan.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 3,
+"flats": [
+{
+"box": [
+0.382,
+0.0,
+0.948,
+0.647
+],
+"bedrooms": [],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.014,
+0.553,
+0.42,
+1.0
+],
+"bedrooms": [],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 2,
+"unit_type": "2 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.396,
+0.0,
+0.953,
+0.636
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 0
+},
+{
+"box": [
+0.561,
+0.527,
+0.948,
+1.0
+],
+"bedrooms": [],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3606Betel & Tulip Tower Plan.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3606Lotus%20%26%20Orchid%20Tower%20Plan.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.472,
+0.018,
+0.958,
+0.607
+],
+"bedrooms": [],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.467,
+0.0,
+0.967,
+0.607
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 0
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3606Lotus & Orchid Tower Plan.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3606Oakwood%20Tower%20Plan.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 2,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 0
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3606Oakwood Tower Plan.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3606Rosewood%20Tower%20Plan.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 3
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 3
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [
+{
+"box": [
+0.019,
+0.607,
+0.358,
+1.0
+],
+"bedrooms": [],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3606Rosewood Tower Plan.pdf"
+}
+]
+},
+"s5021834": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ12539WEB%20FLOOR%20PLAN.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ12539WEB FLOOR PLAN.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ12539BUNK%20FLOOR%20PLAN.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.577,
+0.123,
+0.71,
+0.251
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.431,
+0.135,
+0.565,
+0.263
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ12539BUNK FLOOR PLAN.pdf"
+}
+]
+},
+"s5261113": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ8415Arihant%20Arden%20Floor%20Plan.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [
+{
+"box": [
+0.108,
+0.6,
+0.327,
+0.924
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "3B+2T",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ8415Arihant Arden Floor Plan.pdf"
+}
+]
+},
+"s5026308": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ13904Tower%20A%20%26%20F%20Floor%20Plan.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ13904Tower A & F Floor Plan.pdf"
+}
+]
+},
+"s5168949": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680STAR%20VILLA%20-Model.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3680STAR VILLA -Model.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680T1%20-%20TYPICAL%20FLOOR%20PLAN.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.829,
+0.74,
+0.947,
+0.886
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 2,
+"unit_type": "2 BHK + 2 TOI. & 3 BHK + 2 TOI.",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": 2,
+"local_sizes": []
+}
+],
+"file": "PRJ3680T1 - TYPICAL FLOOR PLAN.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680T2%20-%20TYPICAL%20FLOOR%20PLAN.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.829,
+0.74,
+0.945,
+0.886
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK SMALL",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3680T2 - TYPICAL FLOOR PLAN.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680T1-%20FIRST%20FLOOR%20PLAN.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.829,
+0.74,
+0.945,
+0.886
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 2,
+"unit_type": "2BHK + 2 TOI. & 3 BHK + 2 TOI.",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3680T1- FIRST FLOOR PLAN.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680T8%20%26%20T9%20%28SKY%20VILLA%29%20LOWER%20FLOOR%20PLAN.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ3680T8 & T9 (SKY VILLA) LOWER FLOOR PLAN.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680T8%20%26%20T9%20%28SKY%20VILLA%29%20UPPER%20FLOOR%20PLAN.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ3680T8 & T9 (SKY VILLA) UPPER FLOOR PLAN.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680T2%20-%20FIRST%20FLOOR%20PLAN.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.829,
+0.74,
+0.945,
+0.886
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK SMALL",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3680T2 - FIRST FLOOR PLAN.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680T3%20%26%20T5%20-%20FIRST%20FLOOR%20PLAN.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.466,
+0.228,
+0.819,
+0.781
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 0
+},
+{
+"box": [
+0.839,
+0.721,
+0.95,
+0.858
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK LARGE",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3680T3 & T5 - FIRST FLOOR PLAN.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680T3%20%26%20T5%20-%20TYP%20FLOOR%20PLAN.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.839,
+0.724,
+0.945,
+0.877
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK LARGE",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3680T3 & T5 - TYP FLOOR PLAN.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680DRG-%2037%20-%20STAR%20VILLA.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.102,
+0.053,
+0.188,
+0.139
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.39,
+0.381,
+0.545,
+0.594
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.792,
+0.386,
+0.905,
+0.564
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3680DRG- 37 - STAR VILLA.pdf"
+}
+]
+},
+"s5278885": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ9029first%2C%20second%20and%20third%20floor%20plan.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ9029first, second and third floor plan.pdf"
+}
+]
+},
+"s5169241": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ6801Floor%20plans-2_Part2_Compressed.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.454,
+0.192,
+0.739,
+0.425
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ6801Floor plans-2_Part2_Compressed.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ6801Floor%20plans-1_Compressed.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.15,
+0.031,
+0.855,
+0.49
+],
+"bedrooms": [],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [
+{
+"box": [
+0.164,
+0.021,
+0.87,
+0.483
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 0
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ6801Floor plans-1_Compressed.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ6801Floor%20plans-2_Part1_Compressed.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [
+{
+"box": [
+0.488,
+0.497,
+0.787,
+0.729
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [
+{
+"box": [
+0.512,
+0.062,
+0.884,
+0.305
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.126,
+0.106,
+0.652,
+0.432
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.512,
+0.127,
+0.889,
+0.397
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [
+{
+"box": [
+0.512,
+0.12,
+0.889,
+0.394
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ6801Floor plans-2_Part1_Compressed.pdf"
+}
+]
+},
+"s5436381": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ5662Floor%20Plans.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ5662Floor Plans.pdf"
+}
+]
+},
+"s5168971": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ5424Floor%20Plan%20of%20all%20Types.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.151,
+0.229,
+0.384,
+0.552
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.55,
+0.342,
+0.76,
+0.545
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": [
+[
+"label",
+"ft"
+]
+]
+},
+{
+"page": 2,
+"flats": [
+{
+"box": [
+0.317,
+0.171,
+0.58,
+0.5
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": [
+[
+"label",
+"ft"
+]
+]
+}
+],
+"file": "PRJ5424Floor Plan of all Types.pdf"
+}
+]
+},
+"s5168967": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ5424Floor%20Plan%20of%20all%20Types.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.151,
+0.229,
+0.384,
+0.552
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.55,
+0.342,
+0.76,
+0.545
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": [
+[
+"label",
+"ft"
+]
+]
+},
+{
+"page": 2,
+"flats": [
+{
+"box": [
+0.317,
+0.171,
+0.58,
+0.5
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": [
+[
+"label",
+"ft"
+]
+]
+}
+],
+"file": "PRJ5424Floor Plan of all Types.pdf"
+}
+]
+},
+"s5125261": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ4464ANX-18%20FLOOR%20PLANS%20OF%20ALL%20TYPES.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ4464ANX-18 FLOOR PLANS OF ALL TYPES.pdf"
+}
+]
+},
+"s5021527": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ5435Floor%20Plan%20of%20all%20Types.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ5435Floor Plan of all Types.pdf"
+}
+]
+},
+"s5021529": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ4818FLOOR%20PLANS%20OF%20ALL%20TYPES.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ4818FLOOR PLANS OF ALL TYPES.pdf"
+}
+]
+},
+"s5436377": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ5605Floor%20Plans%20of%20all%20types.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 3,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ5605Floor Plans of all types.pdf"
+}
+]
+},
+"s5021351": {
+"docs": [
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ1440Rera_Snct%20Dwg_DGGN_03_Typical%20Flr%20Plan.jpeg.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ1440Rera_Snct Dwg_DGGN_03_Typical Flr Plan.jpeg.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ1440Rera_Snct%20Dwg_DGGN_04_Typical%20Flr_Fire%20Escp%20copy.jpeg.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.12,
+0.057,
+0.246,
+0.207
+],
+"bedrooms": [
+[
+10.007,
+11.811
+]
+],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [
+[
+10.007,
+11.811
+]
+],
+"agree": 1,
+"bhk": 2,
+"unit_type": "2 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.587,
+0.183,
+0.679,
+0.28
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.288,
+0.636,
+0.396,
+0.716
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.143,
+0.794,
+0.231,
+0.886
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ1440Rera_Snct Dwg_DGGN_04_Typical Flr_Fire Escp copy.jpeg.pdf"
+}
+]
+},
+"s5021521": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ4875Floor%20Plans%20of%20all%20Types.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ4875Floor Plans of all Types.pdf"
+}
+]
+},
+"s5028836": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ4895Floor%20Plans%20of%20All%20Types.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.723,
+0.228,
+0.827,
+0.381
+],
+"bedrooms": [],
+"read_a": [
+[
+10.023,
+10.712
+]
+],
+"read_b": [
+[
+10.007,
+11.811
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.358,
+0.489,
+0.479,
+0.621
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [
+{
+"box": [
+0.389,
+0.046,
+0.619,
+0.265
+],
+"bedrooms": [
+[
+10.351,
+13.156
+]
+],
+"read_a": [
+[
+10.351,
+13.287
+]
+],
+"read_b": [
+[
+10.351,
+13.156
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.389,
+0.699,
+0.619,
+0.916
+],
+"bedrooms": [
+[
+10.335,
+13.123
+]
+],
+"read_a": [
+[
+10.351,
+13.123
+]
+],
+"read_b": [
+[
+10.335,
+13.156
+],
+[
+10.335,
+13.156
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ4895Floor Plans of All Types.pdf"
+}
+]
+},
+"s5093433": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3111TYPICAL%20PLAN%201150%20SQFT..pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.141,
+0.076,
+0.62,
+0.8
+],
+"bedrooms": [
+[
+10.827,
+12.303
+]
+],
+"read_a": [
+[
+10.827,
+12.303
+],
+[
+10.827,
+11.811
+]
+],
+"read_b": [
+[
+10.827,
+12.303
+],
+[
+10.827,
+12.467
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3111TYPICAL PLAN 1150 SQFT..pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3111TYPICAL%20PLAN%201350%20SQFT..pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.118,
+0.09,
+0.66,
+0.795
+],
+"bedrooms": [
+[
+10.007,
+10.827
+],
+[
+10.335,
+11.319
+],
+[
+11.319,
+12.795
+]
+],
+"read_a": [
+[
+10.007,
+10.827
+],
+[
+10.335,
+11.319
+],
+[
+11.319,
+12.795
+]
+],
+"read_b": [
+[
+10.007,
+10.827
+],
+[
+11.319,
+12.795
+],
+[
+10.335,
+11.319
+]
+],
+"agree": 3,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "all",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3111TYPICAL PLAN 1350 SQFT..pdf"
+}
+]
+},
+"s5021528": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ4848Floor%20Plans%20of%20all%20Types.pdf",
+"status": "download failed",
+"pages": [],
+"error": "<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connecti",
+"file": "PRJ4848Floor Plans of all Types.pdf"
+}
+]
+},
+"s5024564": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ4716FLOOR%20PLANS%20OF%20ALL%20TYPES.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.815,
+0.869,
+0.995,
+0.984
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [
+{
+"box": [
+0.815,
+0.866,
+0.995,
+0.982
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [
+{
+"box": [
+0.007,
+0.866,
+0.135,
+0.981
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.824,
+0.869,
+0.995,
+0.982
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ4716FLOOR PLANS OF ALL TYPES.pdf"
+}
+]
+},
+"s5185997": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680T1%20-%20TYPICAL%20FLOOR%20PLAN.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.829,
+0.74,
+0.947,
+0.886
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 2,
+"unit_type": "2 BHK + 2 TOI. & 3 BHK + 2 TOI.",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": 2,
+"local_sizes": []
+}
+],
+"file": "PRJ3680T1 - TYPICAL FLOOR PLAN.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680T2%20-%20TYPICAL%20FLOOR%20PLAN.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.829,
+0.74,
+0.945,
+0.886
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK SMALL",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3680T2 - TYPICAL FLOOR PLAN.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680T8%20%26%20T9%20%28SKY%20VILLA%29%20LOWER%20FLOOR%20PLAN.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ3680T8 & T9 (SKY VILLA) LOWER FLOOR PLAN.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680STAR%20VILLA%20-Model.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3680STAR VILLA -Model.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680T3%20%26%20T5%20-%20TYP%20FLOOR%20PLAN.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.839,
+0.724,
+0.945,
+0.877
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK LARGE",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3680T3 & T5 - TYP FLOOR PLAN.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680T8%20%26%20T9%20%28SKY%20VILLA%29%20UPPER%20FLOOR%20PLAN.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "PRJ3680T8 & T9 (SKY VILLA) UPPER FLOOR PLAN.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680T1-%20FIRST%20FLOOR%20PLAN.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.829,
+0.74,
+0.945,
+0.886
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 2,
+"unit_type": "2BHK + 2 TOI. & 3 BHK + 2 TOI.",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3680T1- FIRST FLOOR PLAN.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680T3%20%26%20T5%20-%20FIRST%20FLOOR%20PLAN.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.466,
+0.228,
+0.819,
+0.781
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 0
+},
+{
+"box": [
+0.839,
+0.721,
+0.95,
+0.858
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK LARGE",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3680T3 & T5 - FIRST FLOOR PLAN.pdf"
+},
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680T2%20-%20FIRST%20FLOOR%20PLAN.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.829,
+0.74,
+0.945,
+0.886
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK SMALL",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3680T2 - FIRST FLOOR PLAN.pdf"
+},
+{
+"name": "Sanctioned Building/ Block Plan (Add Plans for All Buildings or Blocks)",
+"kind": "approved_plan",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ3680DRG-%2037%20-%20STAR%20VILLA.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.102,
+0.053,
+0.188,
+0.139
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.39,
+0.381,
+0.545,
+0.594
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.792,
+0.386,
+0.905,
+0.564
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ3680DRG- 37 - STAR VILLA.pdf"
+}
+]
+},
+"s5129667": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ4358Floor%20Plans%20of%20All%20Types.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [
+{
+"box": [
+0.506,
+0.555,
+0.75,
+0.824
+],
+"bedrooms": [
+[
+12.467,
+21.325
+]
+],
+"read_a": [
+[
+12.467,
+21.325
+]
+],
+"read_b": [
+[
+12.467,
+21.325
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ4358Floor Plans of All Types.pdf"
+}
+]
+},
+"s5436383": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ5679Floor%20Plans%20of%20all%20types.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.306,
+0.306,
+0.868,
+0.737
+],
+"bedrooms": [
+[
+18.045,
+22.047
+]
+],
+"read_a": [
+[
+18.045,
+22.047
+]
+],
+"read_b": [
+[
+18.34,
+22.047
+]
+],
+"agree": 1,
+"bhk": 4,
+"unit_type": "4 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [
+{
+"box": [
+0.268,
+0.288,
+0.868,
+0.731
+],
+"bedrooms": [
+[
+13.255,
+17.618
+],
+[
+13.386,
+15.01
+],
+[
+18.438,
+20.243
+]
+],
+"read_a": [
+[
+11.975,
+14.567
+],
+[
+18.438,
+20.243
+],
+[
+13.386,
+15.01
+],
+[
+13.255,
+17.618
+]
+],
+"read_b": [
+[
+11.647,
+14.567
+],
+[
+13.386,
+15.01
+],
+[
+13.255,
+17.618
+],
+[
+18.438,
+20.243
+]
+],
+"agree": 3,
+"bhk": 4,
+"unit_type": "4 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [
+{
+"box": [
+0.39,
+0.311,
+0.874,
+0.683
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ5679Floor Plans of all types.pdf"
+}
+]
+},
+"s5129139": {
+"docs": [
+{
+"name": "Floor plans of all types",
+"kind": "brochure",
+"url": "https://www.up-rera.in/ViewDocument?Param=PRJ5638Floor%20Plans%20of%20all%20types.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [
+{
+"box": [
+0.458,
+0.313,
+0.645,
+0.516
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.571,
+0.45,
+0.823,
+0.651
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "PRJ5638Floor Plans of all types.pdf"
+}
+]
+}
+}
+}

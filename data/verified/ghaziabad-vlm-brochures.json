@@ -1,0 +1,9436 @@
+{
+"engine": "OpenRouter vision model, two independent reads per flat",
+"societies": {
+"s5332847": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1655896103674bb.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "https://img.staticmb.com/mbimages/project/1655896103674bb.pdf"
+}
+]
+},
+"s5000307": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1658208509892SCC-Sapphire.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 2,
+"flats": [],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 7,
+"flats": [],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 8,
+"flats": [],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 9,
+"flats": [],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 10,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1658208509892SCC-Sapphire.pdf"
+}
+]
+},
+"s5431063": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1745999447833Oakwood-at-the-Prestige-City_brochure.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 2,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 9,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 10,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 11,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 12,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 13,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 14,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 15,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1745999447833Oakwood-at-the-Prestige-City_brochure.pdf"
+}
+]
+},
+"s5095589": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1588743013526gaurs-brochure-150218.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 10,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 11,
+"flats": [],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 12,
+"flats": [],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 13,
+"flats": [],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 14,
+"flats": [],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 15,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 17,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1588743013526gaurs-brochure-150218.pdf"
+}
+]
+},
+"s5423791": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1727951622292Eden-Brochure.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 7,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 14,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 15,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 16,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1727951622292Eden-Brochure.pdf"
+}
+]
+},
+"s5213311": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1650617172918Brochure.pdf",
+"status": "read",
+"pages": [
+{
+"page": 3,
+"flats": [],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [
+{
+"box": [
+0.199,
+0.291,
+0.819,
+0.917
+],
+"bedrooms": [
+[
+10.0,
+12.0
+],
+[
+10.0,
+13.0
+]
+],
+"read_a": [
+[
+10.0,
+12.0
+],
+[
+10.0,
+13.0
+]
+],
+"read_b": [
+[
+10.0,
+12.0
+],
+[
+10.0,
+13.0
+]
+],
+"agree": 2,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 7,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1650617172918Brochure.pdf"
+}
+]
+},
+"s5084003": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1539335604308brochure.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 18,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1539335604308brochure.pdf"
+}
+]
+},
+"s5017449": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1743676243736gulmohar-residency-brochure.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 2,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1743676243736gulmohar-residency-brochure.pdf"
+}
+]
+},
+"s5016547": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1738155180927Kingdom-Homes-Brochure.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 4,
+"flats": [],
+"bhk": 1,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [
+{
+"box": [
+0.735,
+0.13,
+0.943,
+0.357
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": 1,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1738155180927Kingdom-Homes-Brochure.pdf"
+}
+]
+},
+"s5084076": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/16793803305935222049-brochure-pdf.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 3,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+}
+],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 17,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 18,
+"flats": [],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 19,
+"flats": [],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 20,
+"flats": [],
+"bhk": 3,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/16793803305935222049-brochure-pdf.pdf"
+}
+]
+},
+"s5109709": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1748241580525BROCHURE_VAASTU-HOMES_NOV.2024.pdf",
+"status": "read",
+"pages": [
+{
+"page": 25,
+"flats": [],
+"bhk": 4,
+"local_sizes": []
+},
+{
+"page": 26,
+"flats": [],
+"bhk": 6,
+"local_sizes": []
+},
+{
+"page": 27,
+"flats": [],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 28,
+"flats": [],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 29,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [
+[
+11.0,
+13.0
+],
+[
+11.0,
+14.0
+],
+[
+12.0,
+14.25
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 30,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [
+[
+12.0,
+14.25
+]
+],
+"read_a": [
+[
+11.0,
+14.5
+],
+[
+11.0,
+13.0
+],
+[
+12.0,
+14.25
+]
+],
+"read_b": [
+[
+11.25,
+14.5
+],
+[
+11.0,
+12.0
+],
+[
+12.0,
+14.25
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 31,
+"flats": [
+{
+"box": [
+0.153,
+0.547,
+0.535,
+0.884
+],
+"bedrooms": [],
+"read_a": [
+[
+11.5,
+13.0
+]
+],
+"read_b": [
+[
+11.5,
+12.0
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 32,
+"flats": [
+{
+"box": [
+0.157,
+0.523,
+0.544,
+0.862
+],
+"bedrooms": [
+[
+11.5,
+13.0
+]
+],
+"read_a": [
+[
+11.5,
+13.0
+]
+],
+"read_b": [
+[
+11.5,
+13.0
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 3,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1748241580525BROCHURE_VAASTU-HOMES_NOV.2024.pdf"
+}
+]
+},
+"s5017690": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1516877419637New-Brochure-design-(2).pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 8,
+"flats": [
+{
+"box": [
+0.648,
+0.131,
+0.937,
+0.528
+],
+"bedrooms": [],
+"read_a": [
+[
+10.5,
+15.0
+],
+[
+10.5,
+12.0
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": "unknown",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.102,
+0.319,
+0.508,
+0.983
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.543,
+0.559,
+0.778,
+0.943
+],
+"bedrooms": [],
+"read_a": [
+[
+10.5,
+14.917
+],
+[
+11.0,
+13.0
+]
+],
+"read_b": [
+[
+10.007,
+11.811
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 9,
+"flats": [
+{
+"box": [
+0.165,
+0.026,
+0.476,
+0.524
+],
+"bedrooms": [],
+"read_a": [
+[
+11.0,
+13.917
+],
+[
+10.5,
+12.0
+]
+],
+"read_b": [
+[
+10.0,
+11.0
+],
+[
+10.0,
+10.0
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.657,
+0.026,
+0.946,
+0.498
+],
+"bedrooms": [],
+"read_a": [
+[
+10.5,
+14.0
+],
+[
+11.25,
+12.0
+]
+],
+"read_b": [
+[
+10.0,
+10.0
+],
+[
+10.0,
+10.0
+],
+[
+10.0,
+10.0
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.203,
+0.572,
+0.463,
+0.882
+],
+"bedrooms": [],
+"read_a": [
+[
+10.0,
+13.917
+],
+[
+10.0,
+12.0
+]
+],
+"read_b": [
+[
+10.0,
+11.0
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.654,
+0.576,
+0.965,
+0.847
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1516877419637New-Brochure-design-(2).pdf"
+}
+]
+},
+"s5029665": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1639024963852Brochure.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "https://img.staticmb.com/mbimages/project/1639024963852Brochure.pdf"
+}
+]
+},
+"s5016599": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1506772371329Dream-Homes-brochure-1.08.17.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 3,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1506772371329Dream-Homes-brochure-1.08.17.pdf"
+}
+]
+},
+"s5433021": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1750063796833Jade-County-Brochure.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 6,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 7,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 8,
+"flats": [
+{
+"box": [
+0.134,
+0.668,
+0.362,
+0.876
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 9,
+"flats": [
+{
+"box": [
+0.15,
+0.27,
+0.844,
+0.886
+],
+"bedrooms": [],
+"read_a": [
+[
+10.991,
+15.371
+],
+[
+10.991,
+15.01
+],
+[
+10.991,
+12.959
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1750063796833Jade-County-Brochure.pdf"
+}
+]
+},
+"s5423171": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1725356450944Gaur-NYC-Residences_brochure.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 13,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 14,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 15,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 16,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 17,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 18,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 19,
+"flats": [
+{
+"box": [
+0.028,
+0.262,
+0.255,
+0.554
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 20,
+"flats": [
+{
+"box": [
+0.028,
+0.262,
+0.255,
+0.532
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1725356450944Gaur-NYC-Residences_brochure.pdf"
+}
+]
+},
+"s5017448": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1391664419484SVP-Gulmohur-Greens.pdf",
+"status": "read",
+"pages": [
+{
+"page": 5,
+"flats": [
+{
+"box": [
+0.144,
+0.111,
+0.425,
+0.419
+],
+"bedrooms": [],
+"read_a": [
+[
+11.0,
+12.0
+]
+],
+"read_b": [
+[
+10.0,
+11.0
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.597,
+0.107,
+0.883,
+0.444
+],
+"bedrooms": [],
+"read_a": [
+[
+11.0,
+11.75
+],
+[
+10.0,
+14.0
+]
+],
+"read_b": [
+[
+10.007,
+11.811
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.133,
+0.589,
+0.436,
+0.885
+],
+"bedrooms": [],
+"read_a": [
+[
+11.0,
+11.75
+],
+[
+11.5,
+14.75
+]
+],
+"read_b": [
+[
+11.5,
+12.0
+],
+[
+10.0,
+12.0
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [
+{
+"box": [
+0.139,
+0.122,
+0.419,
+0.433
+],
+"bedrooms": [],
+"read_a": [
+[
+10.0,
+11.0
+],
+[
+11.0,
+15.0
+]
+],
+"read_b": [
+[
+10.0,
+11.917
+]
+],
+"agree": 0,
+"bhk": 2,
+"unit_type": "2 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.628,
+0.126,
+0.844,
+0.474
+],
+"bedrooms": [],
+"read_a": [
+[
+11.0,
+12.0
+],
+[
+11.25,
+13.25
+],
+[
+10.0,
+11.25
+]
+],
+"read_b": [
+[
+8.5,
+10.0
+],
+[
+9.5,
+10.0
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.133,
+0.589,
+0.428,
+0.859
+],
+"bedrooms": [
+[
+11.0,
+12.0
+]
+],
+"read_a": [
+[
+11.0,
+12.0
+],
+[
+12.0,
+13.5
+]
+],
+"read_b": [
+[
+11.0,
+12.0
+]
+],
+"agree": 1,
+"bhk": null,
+"unit_type": "1280 sq.ft (Tower 14-15 B C)",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.592,
+0.6,
+0.878,
+0.922
+],
+"bedrooms": [
+[
+11.0,
+12.0
+],
+[
+11.0,
+12.0
+]
+],
+"read_a": [
+[
+11.0,
+12.0
+],
+[
+11.0,
+12.0
+],
+[
+11.0,
+12.0
+]
+],
+"read_b": [
+[
+11.0,
+12.0
+],
+[
+11.0,
+12.0
+]
+],
+"agree": 2,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 7,
+"flats": [
+{
+"box": [
+0.153,
+0.115,
+0.392,
+0.452
+],
+"bedrooms": [
+[
+11.0,
+12.0
+],
+[
+11.0,
+13.0
+]
+],
+"read_a": [
+[
+11.0,
+13.0
+],
+[
+12.0,
+14.5
+],
+[
+11.0,
+12.0
+]
+],
+"read_b": [
+[
+11.0,
+13.0
+],
+[
+11.0,
+12.0
+]
+],
+"agree": 2,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 9,
+"flats": [
+{
+"box": [
+0.494,
+0.044,
+0.956,
+0.593
+],
+"bedrooms": [],
+"read_a": [
+[
+11.0,
+11.75
+],
+[
+11.5,
+14.0
+]
+],
+"read_b": [
+[
+10.007,
+11.811
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 Bedroom with servant villa",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 10,
+"flats": [
+{
+"box": [
+0.047,
+0.044,
+0.506,
+0.563
+],
+"bedrooms": [],
+"read_a": [
+[
+11.0,
+11.0
+],
+[
+11.5,
+14.0
+]
+],
+"read_b": [
+[
+10.007,
+11.811
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 Bedroom without servant villa",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.528,
+0.107,
+0.925,
+0.533
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": 2,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1391664419484SVP-Gulmohur-Greens.pdf"
+}
+]
+},
+"s5084892": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1461668224575brochure.pdf",
+"status": "read",
+"pages": [
+{
+"page": 14,
+"flats": [
+{
+"box": [
+0.558,
+0.252,
+0.964,
+0.77
+],
+"bedrooms": [
+[
+10.0,
+12.0
+]
+],
+"read_a": [
+[
+11.0,
+13.0
+],
+[
+10.0,
+12.0
+]
+],
+"read_b": [
+[
+13.0,
+14.0
+],
+[
+10.0,
+12.0
+]
+],
+"agree": 1,
+"bhk": 4,
+"unit_type": "4 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 15,
+"flats": [
+{
+"box": [
+0.594,
+0.252,
+0.964,
+0.774
+],
+"bedrooms": [],
+"read_a": [
+[
+13.0,
+15.0
+],
+[
+10.0,
+12.5
+]
+],
+"read_b": [
+[
+13.0,
+13.0
+],
+[
+10.0,
+13.0
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 16,
+"flats": [
+{
+"box": [
+0.568,
+0.07,
+0.964,
+0.733
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.039,
+0.319,
+0.396,
+0.785
+],
+"bedrooms": [
+[
+10.0,
+12.0
+]
+],
+"read_a": [
+[
+10.0,
+13.0
+],
+[
+10.0,
+12.0
+]
+],
+"read_b": [
+[
+10.0,
+15.0
+],
+[
+10.0,
+12.0
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 18,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1461668224575brochure.pdf"
+}
+]
+},
+"s5038172": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1643953305781Brochure---Wave-Executive-Floors.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 3,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.182,
+0.099,
+0.823,
+0.629
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 2,
+"unit_type": "2 BHK",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [
+{
+"box": [
+0.245,
+0.096,
+0.771,
+0.632
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1643953305781Brochure---Wave-Executive-Floors.pdf"
+}
+]
+},
+"s5232549": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1614837757685Brochure---Cloud-9-The-Hindon-Avenue.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 9,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 10,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 11,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1614837757685Brochure---Cloud-9-The-Hindon-Avenue.pdf"
+}
+]
+},
+"s5071499": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1534492946848marina_suites_brochure.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "https://img.staticmb.com/mbimages/project/1534492946848marina_suites_brochure.pdf"
+}
+]
+},
+"s5427971": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1739786078855Residena-Web_compressed.pdf",
+"status": "read",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.493,
+0.0,
+0.772,
+0.465
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.055,
+0.168,
+0.447,
+0.658
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.489,
+0.523,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [
+{
+"box": [
+0.538,
+0.02,
+0.981,
+0.456
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.495,
+0.49,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [
+{
+"box": [
+0.552,
+0.161,
+0.948,
+0.772
+],
+"bedrooms": [],
+"read_a": [
+[
+10.25,
+10.833
+],
+[
+12.0,
+14.0
+],
+[
+11.0,
+14.0
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.057,
+0.161,
+0.448,
+0.758
+],
+"bedrooms": [
+[
+11.167,
+14.0
+]
+],
+"read_a": [
+[
+11.167,
+14.0
+],
+[
+11.0,
+13.0
+]
+],
+"read_b": [
+[
+11.167,
+14.0
+],
+[
+10.0,
+13.0
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.562,
+0.161,
+0.938,
+0.772
+],
+"bedrooms": [],
+"read_a": [
+[
+11.333,
+14.0
+],
+[
+13.0,
+14.0
+],
+[
+11.0,
+13.25
+]
+],
+"read_b": [
+[
+10.0,
+11.333
+],
+[
+11.0,
+12.0
+],
+[
+12.0,
+14.583
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [
+{
+"box": [
+0.576,
+0.188,
+0.924,
+0.725
+],
+"bedrooms": [
+[
+11.0,
+12.0
+]
+],
+"read_a": [
+[
+11.0,
+12.0
+],
+[
+11.0,
+14.0
+],
+[
+11.0,
+13.167
+]
+],
+"read_b": [
+[
+9.333,
+11.0
+],
+[
+11.0,
+12.0
+],
+[
+11.0,
+12.0
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.081,
+0.208,
+0.443,
+0.718
+],
+"bedrooms": [
+[
+11.0,
+12.0
+]
+],
+"read_a": [
+[
+11.0,
+12.0
+],
+[
+11.0,
+14.0
+]
+],
+"read_b": [
+[
+8.0,
+12.0
+],
+[
+10.0,
+11.0
+],
+[
+11.0,
+12.0
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [
+{
+"box": [
+0.062,
+0.195,
+0.448,
+0.711
+],
+"bedrooms": [
+[
+11.0,
+12.0
+],
+[
+11.0,
+14.0
+]
+],
+"read_a": [
+[
+11.0,
+12.0
+],
+[
+11.0,
+13.0
+],
+[
+11.0,
+14.0
+]
+],
+"read_b": [
+[
+11.0,
+12.0
+],
+[
+11.0,
+14.0
+],
+[
+11.0,
+12.0
+]
+],
+"agree": 2,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.595,
+0.195,
+0.914,
+0.732
+],
+"bedrooms": [
+[
+10.167,
+10.25
+]
+],
+"read_a": [
+[
+10.0,
+12.5
+],
+[
+10.167,
+10.25
+]
+],
+"read_b": [
+[
+11.583,
+12.333
+],
+[
+10.167,
+10.25
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 7,
+"flats": [
+{
+"box": [
+0.557,
+0.201,
+0.938,
+0.758
+],
+"bedrooms": [
+[
+10.0,
+12.0
+],
+[
+10.5,
+12.5
+]
+],
+"read_a": [
+[
+10.0,
+12.0
+],
+[
+10.667,
+12.5
+]
+],
+"read_b": [
+[
+10.0,
+12.0
+],
+[
+10.5,
+12.667
+]
+],
+"agree": 2,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 8,
+"flats": [],
+"bhk": 1,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1739786078855Residena-Web_compressed.pdf"
+}
+]
+},
+"s5035080": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1394612933063Artha-Brochure.pdf",
+"status": "read",
+"pages": [
+{
+"page": 3,
+"flats": [
+{
+"box": [
+0.531,
+0.015,
+0.976,
+0.331
+],
+"bedrooms": [
+[
+10.007,
+11.811
+]
+],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [
+[
+10.007,
+11.811
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 3,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1394612933063Artha-Brochure.pdf"
+}
+]
+},
+"s5021280": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1756357745083KDP-Grand-Savanna-Brochure.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 3,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "2, 3 BHK",
+"rooms_read": "partial",
+"calls": 4
+}
+],
+"bhk": 3,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1756357745083KDP-Grand-Savanna-Brochure.pdf"
+}
+]
+},
+"s5000162": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1459846963310brochure1.pdf",
+"status": "read",
+"pages": [
+{
+"page": 3,
+"flats": [
+{
+"box": [
+0.212,
+0.063,
+0.81,
+0.441
+],
+"bedrooms": [],
+"read_a": [
+[
+11.0,
+12.333
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 2,
+"unit_type": "2 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.162,
+0.52,
+0.855,
+0.949
+],
+"bedrooms": [
+[
+10.0,
+12.0
+],
+[
+11.0,
+13.0
+]
+],
+"read_a": [
+[
+11.0,
+13.0
+],
+[
+11.25,
+13.0
+],
+[
+10.0,
+12.0
+]
+],
+"read_b": [
+[
+11.0,
+13.0
+],
+[
+10.0,
+12.0
+]
+],
+"agree": 2,
+"bhk": 3,
+"unit_type": "LOTUS (3BR)",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.196,
+0.094,
+0.81,
+0.484
+],
+"bedrooms": [
+[
+10.0,
+11.811
+]
+],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.0,
+12.0
+]
+],
+"read_b": [
+[
+10.0,
+12.0
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "IRIS (3BR)",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.246,
+0.52,
+0.771,
+0.969
+],
+"bedrooms": [],
+"read_a": [
+[
+11.0,
+12.0
+],
+[
+10.0,
+12.5
+]
+],
+"read_b": [
+[
+10.5,
+12.5
+]
+],
+"agree": 0,
+"bhk": 2,
+"unit_type": "2BR",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [
+{
+"box": [
+0.218,
+0.024,
+0.737,
+0.453
+],
+"bedrooms": [],
+"read_a": [
+[
+12.0,
+13.0
+],
+[
+10.0,
+13.5
+]
+],
+"read_b": [
+[
+10.0,
+12.0
+]
+],
+"agree": 0,
+"bhk": 2,
+"unit_type": "2BR with store",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.486,
+0.469,
+0.899,
+0.846
+],
+"bedrooms": [
+[
+10.007,
+11.811
+]
+],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [
+[
+10.007,
+11.811
+]
+],
+"agree": 1,
+"bhk": 2,
+"unit_type": "2BR with store",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.112,
+0.638,
+0.531,
+0.984
+],
+"bedrooms": [],
+"read_a": [
+[
+10.0,
+10.0
+]
+],
+"read_b": [
+[
+10.007,
+11.811
+]
+],
+"agree": 0,
+"bhk": 2,
+"unit_type": "2 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [
+{
+"box": [
+0.235,
+0.035,
+0.737,
+0.472
+],
+"bedrooms": [
+[
+10.0,
+11.811
+]
+],
+"read_a": [
+[
+10.0,
+12.0
+],
+[
+10.0,
+10.0
+],
+[
+10.0,
+11.0
+]
+],
+"read_b": [
+[
+10.007,
+11.811
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3BR",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.235,
+0.531,
+0.687,
+0.945
+],
+"bedrooms": [],
+"read_a": [
+[
+10.0,
+11.0
+],
+[
+11.0,
+11.0
+]
+],
+"read_b": [
+[
+10.007,
+11.811
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3BR",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 7,
+"flats": [
+{
+"box": [
+0.123,
+0.035,
+0.547,
+0.398
+],
+"bedrooms": [],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 2,
+"unit_type": "2 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.441,
+0.35,
+0.894,
+0.638
+],
+"bedrooms": [
+[
+10.007,
+11.811
+]
+],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [
+[
+10.007,
+11.811
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.106,
+0.634,
+0.48,
+0.898
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.508,
+0.661,
+0.888,
+0.933
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1459846963310brochure1.pdf"
+}
+]
+},
+"s5020807": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1387266443770rajnagar-residency.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 5,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 7,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 8,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 9,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 10,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1387266443770rajnagar-residency.pdf"
+}
+]
+},
+"s5242625": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1640153024978drio.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "https://img.staticmb.com/mbimages/project/1640153024978drio.pdf"
+}
+]
+},
+"s5393275": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1750742893931uninav-eden-brochure_compressed.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [
+{
+"box": [
+0.052,
+0.192,
+0.457,
+0.679
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.491,
+0.504,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.753,
+0.017,
+1.0,
+0.35
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.54,
+0.192,
+0.756,
+0.47
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.0,
+0.286,
+0.469,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.54,
+0.436,
+0.824,
+0.722
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1750742893931uninav-eden-brochure_compressed.pdf"
+}
+]
+},
+"s5416845": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1697443794033Brochure---VVIP-Namah.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 30,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 31,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 32,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1697443794033Brochure---VVIP-Namah.pdf"
+}
+]
+},
+"s5018431": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1536124767024brochure.pdf",
+"status": "read",
+"pages": [
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 6
+}
+],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 7,
+"flats": [],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 8,
+"flats": [],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 9,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+0.765,
+0.475
+],
+"bedrooms": [
+[
+11.0,
+11.0
+]
+],
+"read_a": [
+[
+11.0,
+11.0
+]
+],
+"read_b": [
+[
+11.0,
+11.0
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 10,
+"flats": [
+{
+"box": [
+0.503,
+0.584,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 11,
+"flats": [],
+"bhk": 3,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1536124767024brochure.pdf"
+}
+]
+},
+"s5074102": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1749973558491Brochure.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [
+{
+"box": [
+0.595,
+0.021,
+1.0,
+0.329
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 7,
+"flats": [],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 8,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1749973558491Brochure.pdf"
+}
+]
+},
+"s5000395": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1459761829817b.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 10,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1459761829817b.pdf"
+}
+]
+},
+"s5016891": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/16786962869005016891-Brochure--pdf.pdf",
+"status": "read",
+"pages": [
+{
+"page": 6,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 7,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 8,
+"flats": [
+{
+"box": [
+0.529,
+0.12,
+0.956,
+0.412
+],
+"bedrooms": [],
+"read_a": [
+[
+10.0,
+13.833
+],
+[
+10.0,
+11.333
+],
+[
+10.0,
+13.0
+],
+[
+10.0,
+12.333
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.559,
+0.534,
+0.934,
+0.851
+],
+"bedrooms": [
+[
+11.0,
+12.0
+],
+[
+11.0,
+13.0
+]
+],
+"read_a": [
+[
+11.0,
+13.0
+],
+[
+11.0,
+12.0
+],
+[
+10.333,
+10.833
+]
+],
+"read_b": [
+[
+11.0,
+13.0
+],
+[
+11.0,
+12.0
+]
+],
+"agree": 2,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.078,
+0.536,
+0.449,
+0.834
+],
+"bedrooms": [
+[
+10.0,
+12.0
+],
+[
+11.0,
+11.0
+]
+],
+"read_a": [
+[
+11.0,
+11.0
+],
+[
+10.0,
+12.0
+]
+],
+"read_b": [
+[
+11.0,
+11.0
+],
+[
+10.0,
+12.0
+]
+],
+"agree": 2,
+"bhk": 2,
+"unit_type": "2 BHK",
+"rooms_read": "all",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/16786962869005016891-Brochure--pdf.pdf"
+}
+]
+},
+"s5087745": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1484197956213Windsor-Paradise-E-Brochure.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 14,
+"flats": [
+{
+"box": [
+0.0,
+0.085,
+0.3,
+0.34
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 4,
+"unit_type": "4BHK",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 15,
+"flats": [
+{
+"box": [
+0.705,
+0.09,
+1.0,
+0.328
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3BHK",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 16,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 17,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 18,
+"flats": [
+{
+"box": [
+0.0,
+0.079,
+0.303,
+0.339
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3BHK",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 19,
+"flats": [
+{
+"box": [
+0.709,
+0.085,
+1.0,
+0.323
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 20,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 21,
+"flats": [
+{
+"box": [
+0.71,
+0.086,
+1.0,
+0.324
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 2,
+"unit_type": "2BHK",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1484197956213Windsor-Paradise-E-Brochure.pdf"
+}
+]
+},
+"s5073597": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/15766505020961542369520677wave-floors-brochure.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 2,
+"flats": [
+{
+"box": [
+0.492,
+0.693,
+0.913,
+0.949
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 7,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 8,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 9,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/15766505020961542369520677wave-floors-brochure.pdf"
+}
+]
+},
+"s5074292": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1750312955171Fragrance-Brochure.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 2,
+"flats": [
+{
+"box": [
+0.07,
+0.512,
+0.634,
+0.908
+],
+"bedrooms": [],
+"read_a": [
+[
+10.0,
+11.0
+],
+[
+11.0,
+12.0
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [
+{
+"box": [
+0.07,
+0.541,
+0.641,
+0.903
+],
+"bedrooms": [],
+"read_a": [
+[
+10.0,
+11.25
+],
+[
+11.0,
+13.167
+],
+[
+10.167,
+10.333
+]
+],
+"read_b": [
+[
+10.0,
+11.0
+],
+[
+10.0,
+10.0
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [
+[
+11.0,
+11.0
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1750312955171Fragrance-Brochure.pdf"
+}
+]
+},
+"s5095991": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1484042950985brochure.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.551,
+0.403,
+0.734,
+0.616
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.551,
+0.634,
+0.734,
+0.852
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [
+{
+"box": [
+0.063,
+0.375,
+0.246,
+0.593
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 8,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1484042950985brochure.pdf"
+}
+]
+},
+"s5125513": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1564747810459Migsun-E-Brochure-64mb.pdf",
+"status": "read",
+"pages": [
+{
+"page": 11,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 12,
+"flats": [
+{
+"box": [
+0.227,
+0.07,
+0.713,
+0.841
+],
+"bedrooms": [
+[
+10.0,
+10.25
+],
+[
+10.5,
+12.5
+]
+],
+"read_a": [
+[
+10.0,
+10.25
+],
+[
+10.5,
+12.5
+]
+],
+"read_b": [
+[
+10.0,
+10.417
+],
+[
+10.667,
+12.5
+]
+],
+"agree": 2,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 13,
+"flats": [],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 14,
+"flats": [],
+"bhk": 4,
+"local_sizes": []
+},
+{
+"page": 15,
+"flats": [
+{
+"box": [
+0.539,
+0.197,
+0.878,
+0.482
+],
+"bedrooms": [
+[
+11.0,
+12.0
+]
+],
+"read_a": [
+[
+11.0,
+12.0
+]
+],
+"read_b": [
+[
+11.0,
+12.0
+]
+],
+"agree": 1,
+"bhk": 2,
+"unit_type": "2 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 4,
+"local_sizes": []
+},
+{
+"page": 17,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 18,
+"flats": [
+{
+"box": [
+0.511,
+0.622,
+0.698,
+0.79
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 19,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1564747810459Migsun-E-Brochure-64mb.pdf"
+}
+]
+},
+"s5011382": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1467023412313b.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "https://img.staticmb.com/mbimages/project/1467023412313b.pdf"
+}
+]
+},
+"s5126247": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1568003546907brochure.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 10,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 11,
+"flats": [
+{
+"box": [
+0.067,
+0.262,
+0.467,
+0.742
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1568003546907brochure.pdf"
+}
+]
+},
+"s5330159": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1649750542109Brochure---Mehak-Jeevan.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 3,
+"flats": [],
+"bhk": 1,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [],
+"bhk": 3,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1649750542109Brochure---Mehak-Jeevan.pdf"
+}
+]
+},
+"s5084270": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1577095123818bb.pdf",
+"status": "read",
+"pages": [
+{
+"page": 3,
+"flats": [
+{
+"box": [
+0.333,
+0.353,
+0.463,
+0.509
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.531,
+0.37,
+0.65,
+0.475
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.542,
+0.747,
+0.691,
+0.895
+],
+"bedrooms": [
+[
+10.827,
+12.795
+]
+],
+"read_a": [
+[
+10.827,
+12.795
+]
+],
+"read_b": [
+[
+10.827,
+12.795
+]
+],
+"agree": 1,
+"bhk": 1,
+"unit_type": "unknown",
+"rooms_read": "all",
+"calls": 2
+},
+{
+"box": [
+0.843,
+0.77,
+0.922,
+0.863
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.099,
+0.777,
+0.217,
+0.847
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.716,
+0.79,
+0.9,
+0.945
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.308,
+0.36,
+0.498,
+0.515
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.634,
+0.366,
+0.747,
+0.459
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.078,
+0.783,
+0.203,
+0.875
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.513,
+0.834,
+0.659,
+0.925
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [
+{
+"box": [
+0.017,
+0.147,
+0.375,
+0.501
+],
+"bedrooms": [],
+"read_a": [
+[
+10.335,
+14.764
+],
+[
+10.335,
+11.319
+],
+[
+10.827,
+13.369
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 6
+},
+{
+"box": [
+0.564,
+0.333,
+0.691,
+0.427
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.305,
+0.339,
+0.443,
+0.501
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.072,
+0.777,
+0.203,
+0.874
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.557,
+0.784,
+0.697,
+0.949
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1577095123818bb.pdf"
+}
+]
+},
+"s5023939": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1403860554057integrity-brochure.pdf",
+"status": "read",
+"pages": [
+{
+"page": 3,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.541,
+0.151,
+0.923,
+0.391
+],
+"bedrooms": [],
+"read_a": [
+[
+10.0,
+12.0
+],
+[
+9.0,
+10.0
+]
+],
+"read_b": [
+[
+10.5,
+12.0
+],
+[
+9.5,
+10.167
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [
+{
+"box": [
+0.16,
+0.146,
+0.451,
+0.391
+],
+"bedrooms": [
+[
+10.0,
+10.0
+],
+[
+10.5,
+12.0
+],
+[
+10.5,
+13.0
+]
+],
+"read_a": [
+[
+10.5,
+12.0
+],
+[
+10.5,
+13.0
+],
+[
+10.0,
+10.0
+]
+],
+"read_b": [
+[
+10.5,
+12.0
+],
+[
+10.5,
+13.0
+],
+[
+10.0,
+10.0
+]
+],
+"agree": 3,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "all",
+"calls": 2
+},
+{
+"box": [
+0.536,
+0.504,
+0.915,
+0.792
+],
+"bedrooms": [
+[
+10.0,
+12.0
+]
+],
+"read_a": [
+[
+10.0,
+12.5
+],
+[
+10.0,
+12.0
+],
+[
+10.5,
+14.0
+]
+],
+"read_b": [
+[
+10.0,
+12.0
+],
+[
+9.5,
+12.0
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 Bedrooms",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [
+{
+"box": [
+0.531,
+0.146,
+0.858,
+0.369
+],
+"bedrooms": [],
+"read_a": [
+[
+11.0,
+12.0
+],
+[
+11.0,
+13.0
+],
+[
+10.0,
+13.0
+],
+[
+10.0,
+12.0
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.267,
+0.445,
+0.708,
+0.781
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 0
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1403860554057integrity-brochure.pdf"
+}
+]
+},
+"s5120925": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1574836457985brochure.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 3,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1574836457985brochure.pdf"
+}
+]
+},
+"s5195479": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1605776308865Eutopia---Brochure.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 8,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1605776308865Eutopia---Brochure.pdf"
+}
+]
+},
+"s5086467": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1463137533652Brochure-I-part.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "https://img.staticmb.com/mbimages/project/1463137533652Brochure-I-part.pdf"
+}
+]
+},
+"s5010986": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1391856185888brochure.pdf",
+"status": "read",
+"pages": [
+{
+"page": 21,
+"flats": [
+{
+"box": [
+0.237,
+0.122,
+0.74,
+0.802
+],
+"bedrooms": [
+[
+11.0,
+11.5
+]
+],
+"read_a": [
+[
+11.0,
+11.5
+]
+],
+"read_b": [
+[
+11.0,
+11.5
+]
+],
+"agree": 1,
+"bhk": 1,
+"unit_type": "1 BHK",
+"rooms_read": "all",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 22,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 23,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 24,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 25,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 26,
+"flats": [
+{
+"box": [
+0.16,
+0.107,
+0.84,
+0.786
+],
+"bedrooms": [],
+"read_a": [
+[
+11.0,
+12.0
+],
+[
+9.0,
+11.25
+],
+[
+11.0,
+11.25
+]
+],
+"read_b": [
+[
+10.0,
+11.0
+]
+],
+"agree": 0,
+"bhk": 2,
+"unit_type": "2 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 27,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 28,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1391856185888brochure.pdf"
+}
+]
+},
+"s5022545": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1386738021710brochure.pdf",
+"status": "read",
+"pages": [
+{
+"page": 6,
+"flats": [],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 7,
+"flats": [],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 8,
+"flats": [
+{
+"box": [
+0.566,
+0.3,
+0.938,
+0.928
+],
+"bedrooms": [
+[
+10.0,
+11.0
+]
+],
+"read_a": [
+[
+10.0,
+11.0
+],
+[
+10.0,
+13.333
+],
+[
+12.0,
+13.5
+]
+],
+"read_b": [
+[
+10.0,
+11.0
+],
+[
+10.0,
+10.5
+],
+[
+10.5,
+12.0
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 9,
+"flats": [
+{
+"box": [
+0.042,
+0.333,
+0.462,
+0.861
+],
+"bedrooms": [],
+"read_a": [
+[
+11.0,
+13.5
+],
+[
+10.0,
+13.0
+],
+[
+11.0,
+12.0
+],
+[
+10.0,
+12.0
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.531,
+0.333,
+0.969,
+0.861
+],
+"bedrooms": [],
+"read_a": [
+[
+11.0,
+13.5
+],
+[
+11.0,
+12.0
+],
+[
+10.0,
+12.0
+],
+[
+10.0,
+13.0
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 4,
+"local_sizes": []
+},
+{
+"page": 10,
+"flats": [],
+"bhk": 4,
+"local_sizes": []
+},
+{
+"page": 11,
+"flats": [
+{
+"box": [
+0.0,
+0.163,
+0.507,
+0.811
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 13,
+"flats": [
+{
+"box": [
+0.22,
+0.152,
+0.785,
+0.857
+],
+"bedrooms": [
+[
+10.0,
+12.0
+],
+[
+10.0,
+13.0
+],
+[
+11.0,
+12.0
+],
+[
+11.0,
+13.5
+]
+],
+"read_a": [
+[
+11.0,
+13.5
+],
+[
+10.0,
+12.0
+],
+[
+10.0,
+13.0
+],
+[
+11.0,
+12.0
+]
+],
+"read_b": [
+[
+11.0,
+13.5
+],
+[
+10.0,
+13.0
+],
+[
+11.0,
+12.0
+],
+[
+10.0,
+12.0
+]
+],
+"agree": 4,
+"bhk": 4,
+"unit_type": "4 BHK",
+"rooms_read": "all",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1386738021710brochure.pdf"
+}
+]
+},
+"s5021005": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1386678816554Brochure.pdf",
+"status": "read",
+"pages": [
+{
+"page": 5,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 12
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 7,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+}
+],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 8,
+"flats": [],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 9,
+"flats": [
+{
+"box": [
+0.562,
+0.326,
+0.829,
+0.667
+],
+"bedrooms": [
+[
+10.007,
+11.745
+]
+],
+"read_a": [
+[
+10.007,
+11.745
+]
+],
+"read_b": [
+[
+10.007,
+11.745
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.187,
+0.341,
+0.467,
+0.663
+],
+"bedrooms": [
+[
+10.499,
+12.631
+]
+],
+"read_a": [
+[
+10.499,
+12.631
+]
+],
+"read_b": [
+[
+10.499,
+12.631
+]
+],
+"agree": 1,
+"bhk": 2,
+"unit_type": "2 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 1,
+"local_sizes": []
+},
+{
+"page": 10,
+"flats": [
+{
+"box": [
+0.113,
+0.3,
+0.484,
+0.704
+],
+"bedrooms": [
+[
+9.667,
+10.0
+]
+],
+"read_a": [
+[
+10.0,
+13.0
+],
+[
+9.667,
+10.0
+]
+],
+"read_b": [
+[
+9.667,
+10.0
+]
+],
+"agree": 1,
+"bhk": 2,
+"unit_type": "2 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.544,
+0.3,
+0.873,
+0.704
+],
+"bedrooms": [
+[
+10.0,
+12.0
+]
+],
+"read_a": [
+[
+10.0,
+12.0
+]
+],
+"read_b": [
+[
+10.0,
+12.0
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 11,
+"flats": [
+{
+"box": [
+0.111,
+0.3,
+0.476,
+0.696
+],
+"bedrooms": [
+[
+10.0,
+13.0
+]
+],
+"read_a": [
+[
+10.0,
+13.0
+]
+],
+"read_b": [
+[
+10.0,
+13.0
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.556,
+0.3,
+0.842,
+0.704
+],
+"bedrooms": [
+[
+10.007,
+11.811
+]
+],
+"read_a": [
+[
+10.007,
+11.991
+],
+[
+9.25,
+10.0
+],
+[
+10.0,
+10.0
+]
+],
+"read_b": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 12,
+"flats": [
+{
+"box": [
+0.147,
+0.289,
+0.447,
+0.711
+],
+"bedrooms": [
+[
+10.0,
+12.0
+]
+],
+"read_a": [
+[
+10.0,
+12.0
+]
+],
+"read_b": [
+[
+10.0,
+12.0
+],
+[
+10.0,
+12.0
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 13,
+"flats": [],
+"bhk": 3,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1386678816554Brochure.pdf"
+}
+]
+},
+"s5103915": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1668144012339Brochure.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 6,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 7,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 8,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 9,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 10,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1668144012339Brochure.pdf"
+}
+]
+},
+"s5100579": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1537520875703brochure.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 7,
+"flats": [],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 8,
+"flats": [],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 9,
+"flats": [],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 10,
+"flats": [],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 12,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1537520875703brochure.pdf"
+}
+]
+},
+"s5157557": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1664263718718Brochure---Imperial-Heights.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "https://img.staticmb.com/mbimages/project/1664263718718Brochure---Imperial-Heights.pdf"
+}
+]
+},
+"s5071347": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1679652376786Brochure---Saya-Gold-Avenue.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "https://img.staticmb.com/mbimages/project/1679652376786Brochure---Saya-Gold-Avenue.pdf"
+}
+]
+},
+"s5072623": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1549968438093B.pdf",
+"status": "read",
+"pages": [
+{
+"page": 7,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 8,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 9,
+"flats": [
+{
+"box": [
+0.308,
+0.13,
+0.617,
+0.481
+],
+"bedrooms": [
+[
+9.833,
+11.5
+],
+[
+9.833,
+11.833
+]
+],
+"read_a": [
+[
+9.833,
+11.5
+],
+[
+9.833,
+11.833
+]
+],
+"read_b": [
+[
+9.833,
+11.5
+],
+[
+9.833,
+11.833
+]
+],
+"agree": 2,
+"bhk": 2,
+"unit_type": "2 BHK",
+"rooms_read": "all",
+"calls": 2
+},
+{
+"box": [
+0.303,
+0.496,
+0.6,
+0.841
+],
+"bedrooms": [
+[
+9.833,
+11.833
+]
+],
+"read_a": [
+[
+9.833,
+11.833
+],
+[
+9.833,
+11.583
+]
+],
+"read_b": [
+[
+9.833,
+11.833
+],
+[
+11.0,
+11.833
+]
+],
+"agree": 1,
+"bhk": 2,
+"unit_type": "2 BEDROOM + STUDY",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 10,
+"flats": [
+{
+"box": [
+0.375,
+0.144,
+0.692,
+0.474
+],
+"bedrooms": [
+[
+11.25,
+11.833
+]
+],
+"read_a": [
+[
+11.5,
+11.833
+],
+[
+11.25,
+11.833
+]
+],
+"read_b": [
+[
+11.25,
+11.833
+],
+[
+10.833,
+11.167
+]
+],
+"agree": 1,
+"bhk": 2,
+"unit_type": "2 BEDROOM + STUDY",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.372,
+0.481,
+0.7,
+0.789
+],
+"bedrooms": [
+[
+9.833,
+11.5
+],
+[
+9.833,
+11.833
+]
+],
+"read_a": [
+[
+9.833,
+11.5
+],
+[
+9.833,
+11.833
+]
+],
+"read_b": [
+[
+9.833,
+11.5
+],
+[
+9.833,
+11.833
+]
+],
+"agree": 2,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 11,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1549968438093B.pdf"
+}
+]
+},
+"s5117883": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1737967076304Panchsheel-Prime-390-Phase-2-Brochure.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 5,
+"flats": [
+{
+"box": [
+0.081,
+0.686,
+0.219,
+0.847
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [
+{
+"box": [
+0.057,
+0.66,
+0.16,
+0.762
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "HIG-I / 3BHK + DRESS",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 7,
+"flats": [
+{
+"box": [
+0.121,
+0.263,
+0.357,
+0.631
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1737967076304Panchsheel-Prime-390-Phase-2-Brochure.pdf"
+}
+]
+},
+"s5326181": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1656401590585Brochure---Apex-Quebec.pdf",
+"status": "read",
+"pages": [
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.721,
+0.602,
+0.986,
+0.938
+],
+"bedrooms": [],
+"read_a": [
+[
+10.991,
+15.01
+],
+[
+10.991,
+11.975
+],
+[
+11.778,
+12.631
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [
+{
+"box": [
+0.206,
+0.065,
+0.478,
+0.444
+],
+"bedrooms": [],
+"read_a": [
+[
+10.991,
+12.467
+],
+[
+10.991,
+15.01
+],
+[
+11.483,
+11.975
+]
+],
+"read_b": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.975
+],
+[
+10.007,
+14.813
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.713,
+0.091,
+0.985,
+0.422
+],
+"bedrooms": [],
+"read_a": [
+[
+10.991,
+14.026
+],
+[
+10.991,
+11.975
+],
+[
+10.991,
+11.483
+]
+],
+"read_b": [
+[
+10.007,
+13.829
+],
+[
+10.007,
+11.991
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.725,
+0.582,
+0.988,
+0.94
+],
+"bedrooms": [],
+"read_a": [
+[
+11.483,
+11.975
+],
+[
+10.991,
+12.467
+],
+[
+10.007,
+15.01
+]
+],
+"read_b": [
+[
+10.007,
+11.811
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.215,
+0.603,
+0.478,
+0.927
+],
+"bedrooms": [],
+"read_a": [
+[
+10.007,
+14.026
+],
+[
+10.991,
+11.483
+],
+[
+10.991,
+11.975
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [
+{
+"box": [
+0.723,
+0.089,
+0.984,
+0.407
+],
+"bedrooms": [],
+"read_a": [
+[
+9.843,
+10.827
+],
+[
+9.843,
+13.78
+]
+],
+"read_b": [
+[
+10.007,
+11.811
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.232,
+0.103,
+0.477,
+0.416
+],
+"bedrooms": [
+[
+10.007,
+11.811
+]
+],
+"read_a": [
+[
+10.499,
+11.975
+],
+[
+10.007,
+11.975
+]
+],
+"read_b": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.975
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.261,
+0.612,
+0.474,
+0.963
+],
+"bedrooms": [],
+"read_a": [
+[
+10.007,
+10.991
+],
+[
+10.991,
+11.975
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.545,
+0.607,
+0.974,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1656401590585Brochure---Apex-Quebec.pdf"
+}
+]
+},
+"s5418801": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1785303175921Brochure_11zon.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "https://img.staticmb.com/mbimages/project/1785303175921Brochure_11zon.pdf"
+}
+]
+},
+"s5077189": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1739331459849kremlinBrochure.pdf",
+"status": "read",
+"pages": [
+{
+"page": 10,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 11,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 12,
+"flats": [
+{
+"box": [
+0.56,
+0.175,
+0.953,
+0.831
+],
+"bedrooms": [
+[
+12.0,
+15.0
+]
+],
+"read_a": [
+[
+12.0,
+15.0
+],
+[
+10.5,
+12.0
+]
+],
+"read_b": [
+[
+12.0,
+15.0
+],
+[
+10.0,
+12.0
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 13,
+"flats": [
+{
+"box": [
+0.556,
+0.205,
+0.957,
+0.819
+],
+"bedrooms": [
+[
+10.5,
+12.0
+]
+],
+"read_a": [
+[
+10.5,
+12.0
+],
+[
+10.0,
+10.5
+]
+],
+"read_b": [
+[
+10.667,
+12.0
+],
+[
+11.25,
+11.5
+],
+[
+11.5,
+12.25
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 14,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 15,
+"flats": [
+{
+"box": [
+0.556,
+0.187,
+0.957,
+0.825
+],
+"bedrooms": [],
+"read_a": [
+[
+10.833,
+11.0
+],
+[
+10.5,
+14.5
+],
+[
+9.5,
+10.0
+]
+],
+"read_b": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 16,
+"flats": [
+{
+"box": [
+0.564,
+0.271,
+0.962,
+0.867
+],
+"bedrooms": [],
+"read_a": [
+[
+10.5,
+14.0
+],
+[
+10.0,
+11.0
+]
+],
+"read_b": [
+[
+10.007,
+11.811
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 17,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1739331459849kremlinBrochure.pdf"
+}
+]
+},
+"s5082592": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1449226634218Organic_Brochure-final.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "https://img.staticmb.com/mbimages/project/1449226634218Organic_Brochure-final.pdf"
+}
+]
+},
+"s5427959": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1739784672586Diya-Greencity-Brochure-A4.pdf-(1)_11zon.pdf",
+"status": "read",
+"pages": [
+{
+"page": 7,
+"flats": [
+{
+"box": [
+0.177,
+0.219,
+0.833,
+0.809
+],
+"bedrooms": [
+[
+12.0,
+12.0
+]
+],
+"read_a": [
+[
+10.5,
+13.0
+],
+[
+12.0,
+12.0
+]
+],
+"read_b": [
+[
+12.0,
+12.0
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 9,
+"flats": [
+{
+"box": [
+0.106,
+0.244,
+0.904,
+0.774
+],
+"bedrooms": [
+[
+10.5,
+13.833
+],
+[
+11.0,
+14.0
+]
+],
+"read_a": [
+[
+11.0,
+12.0
+],
+[
+10.5,
+13.833
+],
+[
+11.0,
+14.0
+]
+],
+"read_b": [
+[
+10.5,
+13.833
+],
+[
+11.0,
+14.0
+]
+],
+"agree": 2,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1739784672586Diya-Greencity-Brochure-A4.pdf-(1)_11zon.pdf"
+}
+]
+},
+"s5074844": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/16794650638525074844-aggarwal-heights.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 3,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/16794650638525074844-aggarwal-heights.pdf"
+}
+]
+},
+"s5094757": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1739192587643Klassic-Homz-Brochure.pdf",
+"status": "read",
+"pages": [
+{
+"page": 5,
+"flats": [
+{
+"box": [
+0.123,
+0.155,
+0.49,
+0.496
+],
+"bedrooms": [
+[
+10.007,
+10.991
+]
+],
+"read_a": [
+[
+10.007,
+10.991
+]
+],
+"read_b": [
+[
+10.0,
+11.5
+],
+[
+10.0,
+10.0
+],
+[
+10.167,
+11.0
+]
+],
+"agree": 1,
+"bhk": null,
+"unit_type": "T1",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.49,
+0.576,
+0.922,
+0.864
+],
+"bedrooms": [],
+"read_a": [
+[
+10.007,
+10.991
+]
+],
+"read_b": [
+[
+10.007,
+11.811
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1739192587643Klassic-Homz-Brochure.pdf"
+}
+]
+},
+"s5334385": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1707894139336Brochure---ELIGO_compressed.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "https://img.staticmb.com/mbimages/project/1707894139336Brochure---ELIGO_compressed.pdf"
+}
+]
+},
+"s5283853": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1739174527004ats-floral-pathways-brochure.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 7,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 17,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 18,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 26,
+"flats": [
+{
+"box": [
+0.276,
+0.159,
+0.735,
+0.858
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 27,
+"flats": [
+{
+"box": [
+0.183,
+0.505,
+0.427,
+0.713
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": [
+[
+"label",
+"ft"
+],
+[
+"label",
+"ft"
+],
+[
+"label",
+"ft"
+]
+]
+},
+{
+"page": 28,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1739174527004ats-floral-pathways-brochure.pdf"
+}
+]
+},
+"s5325915": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1645091499714Brochure.pdf",
+"status": "read",
+"pages": [
+{
+"page": 9,
+"flats": [
+{
+"box": [
+0.115,
+0.152,
+0.467,
+0.662
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.526,
+0.152,
+0.907,
+0.652
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 14,
+"flats": [
+{
+"box": [
+0.411,
+0.098,
+0.985,
+0.869
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 15,
+"flats": [
+{
+"box": [
+0.45,
+0.19,
+0.946,
+0.948
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.094,
+0.359,
+0.396,
+0.85
+],
+"bedrooms": [],
+"read_a": [
+[
+10.5,
+12.0
+],
+[
+10.5,
+10.583
+]
+],
+"read_b": [
+[
+10.0,
+10.25
+],
+[
+10.0,
+10.25
+],
+[
+10.0,
+10.25
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 16,
+"flats": [
+{
+"box": [
+0.436,
+0.144,
+0.965,
+0.876
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.059,
+0.386,
+0.371,
+0.83
+],
+"bedrooms": [],
+"read_a": [
+[
+10.5,
+12.5
+],
+[
+10.5,
+10.583
+]
+],
+"read_b": [
+[
+10.0,
+10.0
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 17,
+"flats": [],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 18,
+"flats": [
+{
+"box": [
+0.03,
+0.137,
+0.441,
+0.667
+],
+"bedrooms": [
+[
+10.333,
+11.0
+]
+],
+"read_a": [
+[
+10.333,
+11.0
+],
+[
+8.0,
+11.0
+],
+[
+10.583,
+12.0
+]
+],
+"read_b": [
+[
+10.333,
+11.0
+],
+[
+9.0,
+10.0
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.441,
+0.209,
+0.985,
+0.889
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 19,
+"flats": [
+{
+"box": [
+0.47,
+0.196,
+0.99,
+0.895
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.04,
+0.34,
+0.421,
+0.895
+],
+"bedrooms": [],
+"read_a": [
+[
+8.0,
+11.0
+],
+[
+10.333,
+11.0
+],
+[
+10.5,
+12.0
+]
+],
+"read_b": [
+[
+10.007,
+11.811
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 20,
+"flats": [],
+"bhk": 2,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1645091499714Brochure.pdf"
+}
+]
+},
+"s5332505": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1707295111112Amaantra-Crystal-Brochure.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 6,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 7,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 8,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 9,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 10,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 11,
+"flats": [
+{
+"box": [
+0.063,
+0.373,
+0.94,
+0.909
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 0
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1707295111112Amaantra-Crystal-Brochure.pdf"
+}
+]
+},
+"s5418503": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1707544383440Brochure---SG-Vista.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 20,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 21,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 22,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 23,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 24,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1707544383440Brochure---SG-Vista.pdf"
+}
+]
+},
+"s5010656": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1691659478726119792185O-1575940093155.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 1,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 2,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1691659478726119792185O-1575940093155.pdf"
+}
+]
+},
+"s5021754": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1548231799510charms-brochure-050418.pdf",
+"status": "read",
+"pages": [
+{
+"page": 3,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [
+[
+10.5,
+12.0
+]
+],
+"read_b": [
+[
+10.007,
+11.811
+]
+],
+"agree": 0,
+"bhk": 2,
+"unit_type": "2BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [
+{
+"box": [
+0.534,
+0.109,
+0.993,
+0.521
+],
+"bedrooms": [
+[
+10.0,
+11.811
+]
+],
+"read_a": [
+[
+10.5,
+12.0
+],
+[
+10.0,
+12.0
+]
+],
+"read_b": [
+[
+10.007,
+11.811
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 7,
+"flats": [],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 8,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 10,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1548231799510charms-brochure-050418.pdf"
+}
+]
+},
+"s5000737": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/15934115638045000737_Broucher.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 2,
+"flats": [
+{
+"box": [
+0.117,
+0.518,
+0.66,
+0.932
+],
+"bedrooms": [],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 3,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/15934115638045000737_Broucher.pdf"
+}
+]
+},
+"s5116005": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1528266014688prodfdbksystem_55adb713-afdb-471d-88e7-7b74ebefa6c3.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 3,
+"flats": [],
+"bhk": 1,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [],
+"bhk": 2,
+"local_sizes": []
+},
+{
+"page": 5,
+"flats": [],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 9,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1528266014688prodfdbksystem_55adb713-afdb-471d-88e7-7b74ebefa6c3.pdf"
+}
+]
+},
+"s5092477": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1465379772814brochure.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 8,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 4
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 11,
+"flats": [],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 12,
+"flats": [],
+"bhk": 3,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1465379772814brochure.pdf"
+}
+]
+},
+"s5000852": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1391420882523IndirapuramSunriseGreens.pdf",
+"status": "read",
+"pages": [
+{
+"page": 5,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [
+{
+"box": [
+0.07,
+0.047,
+0.465,
+0.703
+],
+"bedrooms": [
+[
+11.0,
+13.333
+],
+[
+11.583,
+12.333
+]
+],
+"read_a": [
+[
+11.583,
+12.5
+],
+[
+11.0,
+13.5
+],
+[
+11.0,
+13.0
+]
+],
+"read_b": [
+[
+11.583,
+12.333
+],
+[
+11.0,
+13.333
+],
+[
+11.5,
+12.0
+]
+],
+"agree": 2,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.57,
+0.074,
+0.965,
+0.655
+],
+"bedrooms": [],
+"read_a": [
+[
+11.0,
+13.0
+],
+[
+11.833,
+13.0
+],
+[
+11.583,
+12.5
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 7,
+"flats": [
+{
+"box": [
+0.11,
+0.171,
+0.59,
+0.637
+],
+"bedrooms": [],
+"read_a": [
+[
+10.583,
+12.75
+],
+[
+12.75,
+13.0
+],
+[
+11.0,
+13.5
+]
+],
+"read_b": [
+[
+10.583,
+12.333
+],
+[
+10.0,
+12.0
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 8,
+"flats": [
+{
+"box": [
+0.375,
+0.141,
+0.95,
+0.604
+],
+"bedrooms": [],
+"read_a": [
+[
+11.0,
+13.0
+],
+[
+11.0,
+13.5
+]
+],
+"read_b": [
+[
+11.0,
+12.0
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 9,
+"flats": [
+{
+"box": [
+0.515,
+0.0,
+1.0,
+0.694
+],
+"bedrooms": [],
+"read_a": [
+[
+11.0,
+13.0
+],
+[
+11.0,
+13.333
+]
+],
+"read_b": [
+[
+11.0,
+11.0
+],
+[
+11.0,
+12.0
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.0,
+0.102,
+0.49,
+0.701
+],
+"bedrooms": [],
+"read_a": [
+[
+11.0,
+13.0
+],
+[
+11.75,
+13.0
+]
+],
+"read_b": [
+[
+10.0,
+11.0
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 10,
+"flats": [
+{
+"box": [
+0.05,
+0.2,
+0.48,
+0.58
+],
+"bedrooms": [],
+"read_a": [
+[
+11.0,
+13.583
+],
+[
+11.0,
+13.0
+]
+],
+"read_b": [
+[
+11.333,
+12.583
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 11,
+"flats": [
+{
+"box": [
+0.03,
+0.082,
+0.575,
+0.619
+],
+"bedrooms": [],
+"read_a": [
+[
+11.0,
+13.0
+],
+[
+11.0,
+13.75
+]
+],
+"read_b": [
+[
+13.0,
+13.0
+],
+[
+11.5,
+13.5
+],
+[
+11.5,
+12.0
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1391420882523IndirapuramSunriseGreens.pdf"
+}
+]
+},
+"s5218563": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1710415417652456610910O-1700202544164.pdf",
+"status": "read",
+"pages": [
+{
+"page": 34,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [
+[
+10.0,
+12.0
+]
+],
+"read_a": [
+[
+10.0,
+11.0
+],
+[
+10.0,
+12.0
+],
+[
+11.75,
+13.0
+]
+],
+"read_b": [
+[
+10.0,
+12.0
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 36,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [
+[
+10.5,
+10.5
+],
+[
+10.0,
+12.0
+],
+[
+10.0,
+12.5
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 38,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [
+[
+10.0,
+12.0
+],
+[
+10.5,
+13.417
+],
+[
+10.5,
+12.833
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 39,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK Mark 3",
+"rooms_read": "partial",
+"calls": 4
+}
+],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 40,
+"flats": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"bedrooms": [],
+"read_a": [
+[
+11.0,
+12.0
+],
+[
+11.0,
+14.0
+],
+[
+10.0,
+14.0
+]
+],
+"read_b": [
+[
+9.5,
+10.5
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1710415417652456610910O-1700202544164.pdf"
+}
+]
+},
+"s5321153": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1746700853367Panchsheel-Park-Phase-1-Brochure-(1)_11zon.pdf",
+"status": "no unit plans found",
+"pages": [],
+"file": "https://img.staticmb.com/mbimages/project/1746700853367Panchsheel-Park-Phase-1-Brochure-(1)_11zon.pdf"
+}
+]
+},
+"s5191231": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/17044367818795191231.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 13,
+"flats": [
+{
+"box": [
+0.055,
+0.102,
+0.311,
+0.517
+],
+"bedrooms": [],
+"read_a": [
+[
+11.167,
+11.333
+],
+[
+10.833,
+11.0
+],
+[
+11.833,
+14.0
+],
+[
+11.0,
+15.0
+]
+],
+"read_b": [
+[
+11.5,
+13.0
+],
+[
+11.5,
+14.0
+]
+],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/17044367818795191231.pdf"
+}
+]
+},
+"s5324323": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1707226672646Brochure_compressed.pdf",
+"status": "download failed",
+"pages": [],
+"error": "HTTP Error 404: Not Found",
+"file": "https://img.staticmb.com/mbimages/project/1707226672646Brochure_compressed.pdf"
+}
+]
+},
+"s5009836": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1757762873473Palm-Resort-Addela-Tower.pdf",
+"status": "read",
+"pages": [
+{
+"page": 5,
+"flats": [
+{
+"box": [
+0.511,
+0.447,
+0.82,
+0.784
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [
+{
+"box": [
+0.524,
+0.039,
+0.895,
+0.418
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.673,
+0.472,
+0.947,
+0.742
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 7,
+"flats": [
+{
+"box": [
+0.146,
+0.095,
+0.453,
+0.459
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.5,
+0.165,
+0.843,
+0.564
+],
+"bedrooms": [
+[
+10.0,
+13.0
+],
+[
+11.0,
+17.0
+]
+],
+"read_a": [
+[
+11.0,
+17.0
+],
+[
+10.0,
+13.0
+]
+],
+"read_b": [
+[
+11.0,
+17.0
+],
+[
+10.0,
+13.0
+]
+],
+"agree": 2,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 4
+},
+{
+"box": [
+0.633,
+0.856,
+0.793,
+0.983
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 8,
+"flats": [
+{
+"box": [
+0.176,
+0.131,
+0.383,
+0.367
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 9,
+"flats": [
+{
+"box": [
+0.533,
+0.101,
+0.828,
+0.369
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1757762873473Palm-Resort-Addela-Tower.pdf"
+}
+]
+},
+"s5018477": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1386675106730Brochure.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 10,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1386675106730Brochure.pdf"
+}
+]
+},
+"s5191235": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1710413992446435602200O-1690270022851.pdf",
+"status": "plans found, no agreed sizes",
+"pages": [
+{
+"page": 7,
+"flats": [
+{
+"box": [
+0.667,
+0.468,
+0.808,
+0.608
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.078,
+0.654,
+0.296,
+0.898
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.456,
+0.794,
+0.609,
+0.927
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 2,
+"unit_type": "2BHK",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 8,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 9,
+"flats": [
+{
+"box": [
+0.08,
+0.673,
+0.238,
+0.806
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1710413992446435602200O-1690270022851.pdf"
+}
+]
+},
+"s5424247": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1739183687210Begonia-BROCHURE-2025---Pranav-Kumar_11zon.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 19,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 20,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 21,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 22,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 23,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 24,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 25,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1739183687210Begonia-BROCHURE-2025---Pranav-Kumar_11zon.pdf"
+}
+]
+},
+"s5020468": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1392202208838bochurew.pdf",
+"status": "read",
+"pages": [
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.65,
+0.169,
+0.916,
+0.416
+],
+"bedrooms": [
+[
+10.0,
+11.0
+],
+[
+10.0,
+12.0
+]
+],
+"read_a": [
+[
+10.0,
+12.0
+],
+[
+10.0,
+11.0
+]
+],
+"read_b": [
+[
+10.0,
+12.0
+],
+[
+10.0,
+11.0
+]
+],
+"agree": 2,
+"bhk": 2,
+"unit_type": "2 BHK",
+"rooms_read": "all",
+"calls": 2
+},
+{
+"box": [
+0.59,
+0.568,
+0.934,
+0.897
+],
+"bedrooms": [
+[
+10.0,
+11.0
+],
+[
+10.0,
+13.0
+]
+],
+"read_a": [
+[
+10.0,
+13.0
+],
+[
+10.0,
+11.0
+]
+],
+"read_b": [
+[
+10.0,
+13.0
+],
+[
+10.0,
+11.0
+]
+],
+"agree": 2,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1392202208838bochurew.pdf"
+}
+]
+},
+"s5041132": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1737349946180MCC-Signature-Heights-Brochure.pdf",
+"status": "read",
+"pages": [
+{
+"page": 3,
+"flats": [
+{
+"box": [
+0.02,
+0.06,
+0.352,
+0.39
+],
+"bedrooms": [
+[
+10.0,
+11.0
+],
+[
+10.333,
+11.0
+]
+],
+"read_a": [
+[
+10.0,
+11.0
+],
+[
+10.333,
+11.0
+]
+],
+"read_b": [
+[
+10.0,
+11.0
+],
+[
+10.333,
+11.0
+]
+],
+"agree": 2,
+"bhk": 2,
+"unit_type": "2 BHK",
+"rooms_read": "all",
+"calls": 2
+},
+{
+"box": [
+0.522,
+0.057,
+0.868,
+0.427
+],
+"bedrooms": [
+[
+10.333,
+11.0
+],
+[
+11.0,
+12.833
+]
+],
+"read_a": [
+[
+10.333,
+11.0
+],
+[
+11.0,
+12.833
+]
+],
+"read_b": [
+[
+10.333,
+11.0
+],
+[
+11.0,
+12.833
+]
+],
+"agree": 2,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 4,
+"flats": [
+{
+"box": [
+0.497,
+0.0,
+1.0,
+0.483
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.018,
+0.093,
+0.357,
+0.44
+],
+"bedrooms": [
+[
+10.0,
+12.0
+],
+[
+11.0,
+15.833
+]
+],
+"read_a": [
+[
+10.0,
+12.0
+],
+[
+11.0,
+15.833
+]
+],
+"read_b": [
+[
+11.0,
+15.833
+],
+[
+10.0,
+12.0
+]
+],
+"agree": 2,
+"bhk": 2,
+"unit_type": "2 BHK",
+"rooms_read": "all",
+"calls": 2
+},
+{
+"box": [
+0.018,
+0.583,
+0.385,
+0.88
+],
+"bedrooms": [
+[
+10.0,
+12.0
+]
+],
+"read_a": [
+[
+10.583,
+15.833
+],
+[
+10.0,
+12.0
+]
+],
+"read_b": [
+[
+10.583,
+13.833
+],
+[
+10.0,
+12.0
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.825,
+0.603,
+0.985,
+0.84
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1737349946180MCC-Signature-Heights-Brochure.pdf"
+}
+]
+},
+"s5094053": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/1505883923874brochure.pdf",
+"status": "read",
+"pages": [
+{
+"page": 10,
+"flats": [
+{
+"box": [
+0.66,
+0.667,
+0.906,
+0.919
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 11,
+"flats": [
+{
+"box": [
+0.088,
+0.157,
+0.633,
+0.848
+],
+"bedrooms": [
+[
+10.531,
+14.075
+]
+],
+"read_a": [
+[
+10.007,
+11.975
+],
+[
+10.531,
+14.075
+]
+],
+"read_b": [
+[
+10.531,
+14.075
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.68,
+0.6,
+0.929,
+0.848
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 12,
+"flats": [
+{
+"box": [
+0.636,
+0.062,
+0.896,
+0.371
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 2,
+"unit_type": "2 BHK + St. Room",
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.088,
+0.143,
+0.599,
+0.867
+],
+"bedrooms": [
+[
+10.007,
+11.975
+]
+],
+"read_a": [
+[
+10.007,
+11.975
+]
+],
+"read_b": [
+[
+10.007,
+11.975
+],
+[
+8.005,
+9.744
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.653,
+0.395,
+0.889,
+0.671
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.66,
+0.681,
+0.909,
+0.929
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 0
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 13,
+"flats": [
+{
+"box": [
+0.101,
+0.152,
+0.64,
+0.762
+],
+"bedrooms": [
+[
+10.007,
+11.975
+],
+[
+10.007,
+12.041
+]
+],
+"read_a": [
+[
+10.007,
+12.073
+],
+[
+10.007,
+12.041
+],
+[
+10.203,
+14.075
+]
+],
+"read_b": [
+[
+10.007,
+12.041
+],
+[
+10.007,
+11.975
+]
+],
+"agree": 2,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.66,
+0.619,
+0.909,
+0.871
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 14,
+"flats": [
+{
+"box": [
+0.613,
+0.033,
+0.879,
+0.29
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK+ St. Room",
+"rooms_read": "partial",
+"calls": 1
+},
+{
+"box": [
+0.084,
+0.176,
+0.519,
+0.719
+],
+"bedrooms": [
+[
+10.991,
+11.975
+],
+[
+11.647,
+11.647
+]
+],
+"read_a": [
+[
+10.0,
+12.0
+],
+[
+11.0,
+12.0
+],
+[
+11.667,
+11.667
+]
+],
+"read_b": [
+[
+11.647,
+11.647
+],
+[
+10.991,
+11.975
+]
+],
+"agree": 2,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.172,
+0.262,
+0.586,
+0.829
+],
+"bedrooms": [
+[
+10.991,
+11.811
+]
+],
+"read_a": [
+[
+10.007,
+11.975
+],
+[
+10.991,
+11.975
+],
+[
+11.647,
+11.647
+]
+],
+"read_b": [
+[
+10.991,
+11.811
+]
+],
+"agree": 1,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.606,
+0.324,
+0.899,
+0.624
+],
+"bedrooms": [],
+"read_a": [
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+],
+[
+10.007,
+11.811
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.653,
+0.676,
+0.906,
+0.929
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 15,
+"flats": [
+{
+"box": [
+0.094,
+0.21,
+0.623,
+0.795
+],
+"bedrooms": [],
+"read_a": [
+[
+10.991,
+11.975
+],
+[
+10.007,
+11.975
+]
+],
+"read_b": [],
+"agree": 0,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.66,
+0.633,
+0.909,
+0.881
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 16,
+"flats": [
+{
+"box": [
+0.088,
+0.167,
+0.603,
+0.89
+],
+"bedrooms": [
+[
+10.007,
+11.975
+]
+],
+"read_a": [
+[
+10.007,
+11.975
+]
+],
+"read_b": [
+[
+10.007,
+11.998
+]
+],
+"agree": 1,
+"bhk": 2,
+"unit_type": "2 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.653,
+0.662,
+0.906,
+0.914
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 0
+}
+],
+"bhk": null,
+"local_sizes": []
+},
+{
+"page": 17,
+"flats": [
+{
+"box": [
+0.088,
+0.105,
+0.593,
+0.867
+],
+"bedrooms": [
+[
+10.007,
+10.991
+],
+[
+10.007,
+11.975
+]
+],
+"read_a": [
+[
+10.007,
+10.991
+],
+[
+10.007,
+11.975
+],
+[
+10.007,
+14.928
+]
+],
+"read_b": [
+[
+10.007,
+10.991
+],
+[
+10.007,
+11.975
+]
+],
+"agree": 2,
+"bhk": 3,
+"unit_type": "3 BHK",
+"rooms_read": "partial",
+"calls": 2
+},
+{
+"box": [
+0.606,
+0.262,
+0.896,
+0.557
+],
+"bedrooms": [],
+"read_a": [],
+"read_b": [],
+"agree": 0,
+"bhk": null,
+"unit_type": null,
+"rooms_read": "partial",
+"calls": 1
+}
+],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/1505883923874brochure.pdf"
+}
+]
+},
+"s5000945": {
+"docs": [
+{
+"name": "builder brochure",
+"kind": "brochure",
+"url": "https://img.staticmb.com/mbimages/project/14600090959641448357279grand.pdf",
+"status": "no unit plans found",
+"pages": [
+{
+"page": 2,
+"flats": [],
+"bhk": 3,
+"local_sizes": []
+},
+{
+"page": 6,
+"flats": [],
+"bhk": null,
+"local_sizes": []
+}
+],
+"file": "https://img.staticmb.com/mbimages/project/14600090959641448357279grand.pdf"
+}
+]
+}
+}
+}

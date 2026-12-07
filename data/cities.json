@@ -1,0 +1,8 @@
+{
+  "gurgaon": { "name": "Gurugram", "magicbricks": "gurgaon", "bbox": [28.33, 76.88, 28.55, 77.16], "center": [77.065, 28.425], "zoom": 12.4 },
+  "bangalore": { "name": "Bengaluru", "magicbricks": "bangalore", "bbox": [12.80, 77.40, 13.20, 77.80], "center": [77.60, 12.97], "zoom": 11.4 },
+  "mumbai": { "name": "Mumbai", "magicbricks": "mumbai", "bbox": [18.89, 72.77, 19.30, 73.05], "center": [72.88, 19.08], "zoom": 11.4 },
+  "noida": { "name": "Noida", "magicbricks": "noida", "bbox": [28.34, 77.25, 28.66, 77.54], "center": [77.40, 28.50], "zoom": 12.3 },
+  "greater-noida": { "name": "Greater Noida", "magicbricks": "greater-noida", "bbox": [28.28, 77.33, 28.65, 77.70], "center": [77.51, 28.47], "zoom": 12.0 },
+  "ghaziabad": { "name": "Ghaziabad", "magicbricks": "ghaziabad", "bbox": [28.44, 77.22, 28.86, 77.60], "center": [77.41, 28.65], "zoom": 12.0 }
+}
