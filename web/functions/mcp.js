@@ -309,7 +309,7 @@ export async function onRequest({ request, env }) {
     switch (msg.method) {
       case 'initialize':
         return reply({ protocolVersion: msg.params?.protocolVersion || PROTOCOL, capabilities: { tools: {} },
-          serverInfo: { name: 'flat-finder', version: '0.2.0' },
+          serverInfo: { name: 'find-your-home', version: '0.2.0' },
           instructions: 'Search Indian housing societies by sector, real bedroom sizes, buy or rent budget, amenities and what is nearby. search_societies lists every match (paginate with offset, up to 200 per call); breakdown groups them by locality, BHK, amenity, metro distance or rent/price band; list_localities gives exact sector names. Always say which results are verified, likely or estimated, and share the Find Your Home link for each society.' });
       case 'notifications/initialized':
         return new Response(null, { status: 202 });

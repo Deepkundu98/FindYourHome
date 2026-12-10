@@ -88,13 +88,13 @@ Find Your Home is an MCP server at `https://flat-finder.pages.dev/mcp`. In Claud
 ## Search from a terminal
 
 ```bash
-npx github:kairothq/flat-finder --bhk 3,4 --min-bedroom "11'3x12'3" --min-sqft 1620 --amenity squash --likely
-npx github:kairothq/flat-finder --bhk 3 --max-rent 80k --amenity pool
+npx github:Deepkundu98/FindYourHome --bhk 3,4 --min-bedroom "11'3x12'3" --min-sqft 1620 --amenity squash --likely
+npx github:Deepkundu98/FindYourHome --bhk 3 --max-rent 80k --amenity pool
 ```
 
 ## Use it with Claude Code
 
-`skills/flat-finder/SKILL.md` is a Claude Code skill. Copy it into `~/.claude/skills/flat-finder/` and ask Claude to "add Bangalore to Find Your Home", "verify Ireo Skyon", or "find me a 3 BHK with every bedroom at least 11 by 12 feet". It follows the same rules as this repo: primary sources first, never estimate, every number keeps its page.
+`skills/find-your-home/SKILL.md` is a Claude Code skill, named `find-your-home`. Copy it into `~/.claude/skills/find-your-home/` and ask Claude to "add Bangalore to Find Your Home", "verify Ireo Skyon", or "find me a 3 BHK with every bedroom at least 11 by 12 feet". It follows the same rules as this repo: primary sources first, never estimate, every number keeps its page.
 
 ## Run it
 

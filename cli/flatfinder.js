@@ -8,7 +8,7 @@ export const SITE = 'https://flat-finder.pages.dev';
 
 export const HELP = `flatfinder: find your home, by the smallest bedroom you can live with
 
-  npx github:kairothq/flat-finder [options]
+  npx github:Deepkundu98/FindYourHome [options]
 
   --city <id>            gurgaon (default), noida, greater-noida, ghaziabad
   --bhk 3,4              BHK types

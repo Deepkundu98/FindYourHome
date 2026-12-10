@@ -1,13 +1,13 @@
 ---
-name: flat-finder
+name: find-your-home
 description: Use to find flats by room size and amenities, to add a new city to Find Your Home, or to verify a housing society's real bedroom sizes from builder brochures and RERA plans. Triggers on "find me a flat", "smallest bedroom", "add Bangalore to Find Your Home", "add Bangalore to flat finder", "verify <society>", "research this society", or a Find Your Home GitHub issue titled "Research: ...".
 ---
 
 # Find Your Home
 
-Find Your Home (https://flat-finder.pages.dev, repo `kairothq/flat-finder`) puts every housing society in a city on one map. Portal data covers every society; **verified rows** (bedroom sides read from builder brochures or RERA plans) are what make the room filter trustworthy. This skill does three jobs. Pick the one the user asked for.
+Find Your Home (https://flat-finder.pages.dev, repo `Deepkundu98/FindYourHome`) puts every housing society in a city on one map. Portal data covers every society; **verified rows** (bedroom sides read from builder brochures or RERA plans) are what make the room filter trustworthy. This skill does three jobs. Pick the one the user asked for.
 
-Work from a clone of the repo: `gh repo clone kairothq/flat-finder && cd flat-finder`.
+Work from a clone of the repo: `gh repo clone Deepkundu98/FindYourHome && cd FindYourHome`.
 
 ## Rules (all jobs)
 
@@ -21,7 +21,7 @@ Work from a clone of the repo: `gh repo clone kairothq/flat-finder && cd flat-fi
 ## Job 1: search
 
 ```bash
-npx github:kairothq/flat-finder --city gurgaon --bhk 3,4 --min-bedroom "11'3x12'3" --min-sqft 1620 --amenity squash --likely
+npx github:Deepkundu98/FindYourHome --city gurgaon --bhk 3,4 --min-bedroom "11'3x12'3" --min-sqft 1620 --amenity squash --likely
 ```
 
 Explain the verdicts: **match** (every bedroom read and passes), **likely** (rooms read so far pass, not all read), societies with no room data are "not checked yet" and are never shown as matches. Offer Job 3 for the most promising "not checked yet" societies.

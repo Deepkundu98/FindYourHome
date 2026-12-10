@@ -75,7 +75,7 @@ def ask_usage(prompt, image_bytes=None, mime="image/png", temperature=0.0, max_t
         try:
             req = urllib.request.Request(URL, data=json.dumps(body).encode(), headers={
                 "Authorization": f"Bearer {key()}", "Content-Type": "application/json",
-                "HTTP-Referer": "https://github.com/kairothq/flat-finder", "X-Title": "Find Your Home"})
+                "HTTP-Referer": "https://github.com/Deepkundu98/FindYourHome", "X-Title": "Find Your Home"})
             with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
                 data = json.loads(r.read())
             msg = data["choices"][0]["message"]
