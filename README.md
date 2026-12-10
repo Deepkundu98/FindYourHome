@@ -75,6 +75,18 @@ The yield is fitted per city, so Gurugram and Noida each use their own market.
 
 Cards also show resident ratings by category, review snippets, the 5-year price per sq ft trend, and links to Google Maps (with Google reviews) and directions.
 
+## Commute to work
+
+Open any society and a **Commute to work** box shows how far it is from the offices people in these cities work at. The five nearest offices are listed first; a dropdown reaches every other. Pick your office once and the choice is remembered, so every society you open after that shows its distance to your office. Each row links to Google Maps directions and to the office's point on OpenStreetMap.
+
+The offices are a curated seed in `data/offices.json`: company campuses (Infosys, HCL, Adobe, American Express, Ericsson, Genpact and others) and the business parks they sit in (DLF Cyber City, Udyog Vihar, Logix Cyber Park). Every point is an OpenStreetMap feature and links back to it. Distances are straight-line (haversine), never a road estimate, and the note under the box says so. Nothing is estimated.
+
+To add or move an office, edit `data/offices.json` and publish it:
+
+```bash
+cd pipeline && python offices.py
+```
+
 ## Download the data
 
 - `/data/<city>-societies.csv`: one row per society (location, type, listings, buy and rent medians and estimates per BHK, ratings, amenities, the RERA registration and promoter, links to the approved plans and floor plans, links).
@@ -105,6 +117,7 @@ python3 mb_crawl.py list gurgaon && python3 mb_crawl.py projects gurgaon   # pol
 python3 osm_fetch.py gurgaon
 python3 uprera.py noida            # UP RERA filings: noida | greater-noida | ghaziabad
 python3 build_city.py gurgaon                                               # -> web/public/data/
+python3 offices.py                                                          # validate data/offices.json -> web/public/data/offices.json
 
 # room sizes out of plans and brochures, read by a vision model (resumable; rebuilds when done)
 uv run --with pymupdf --with pillow --with numpy --with scipy python run_reader.py rera noida greater-noida ghaziabad
