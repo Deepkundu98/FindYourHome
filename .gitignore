@@ -11,3 +11,8 @@ __pycache__/
 
 pipeline/cache_*.log
 data/verified/*-ai.json.bak
+
+# local Cloudflare Pages dev state and local secrets
+web/.wrangler/
+web/.dev.vars
+web/.dev.vars.*

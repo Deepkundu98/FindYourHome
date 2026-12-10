@@ -1,6 +1,6 @@
 ---
 name: flat-finder
-description: Use to find flats by room size and amenities, to add a new city to Find Your Home, or to verify a housing society's real bedroom sizes from builder brochures and RERA plans. Triggers on "find me a flat", "smallest bedroom", "add Bangalore to flat finder", "verify <society>", "research this society", or a Find Your Home GitHub issue titled "Research: ...".
+description: Use to find flats by room size and amenities, to add a new city to Find Your Home, or to verify a housing society's real bedroom sizes from builder brochures and RERA plans. Triggers on "find me a flat", "smallest bedroom", "add Bangalore to Find Your Home", "add Bangalore to flat finder", "verify <society>", "research this society", or a Find Your Home GitHub issue titled "Research: ...".
 ---
 
 # Find Your Home
