@@ -4,6 +4,7 @@ import { searchSocieties } from './search.js';
 import { createFeed } from './feed.js';
 import { LOCATE_MESSAGES, locate, pickOnMap } from './locate.js';
 import { AMENITY_KEYS, DEFAULT_CRITERIA, NEAR, RANK, feetLabel, formatINR, matchSociety, matchUnit, priceFor, roomPasses } from './filters.js';
+import { formatDistance, rankOffices } from './commute.js';
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -29,18 +30,23 @@ const STATE_LABEL = { match: 'Matches your search', likely: 'Likely match', prob
 let crit = structuredClone(DEFAULT_CRITERIA);
 let baseMode = BASE_MODES.includes(params.get('map')) ? params.get('map') : 'streets';
 let roomMode = 'off', areaUnit = 'gaj', sortBy = 'best';
-let data, byId, map, feed, selected = null, states = new Map(), tourTimer = null, cityId = 'gurgaon', details = null;
-let myList = [], allAmenities = [];
+let data, byId, map, feed, selected = null, states = new Map(), tourTimer = null, cityId = 'gurgaon', details = null, cities = {};
+let myList = [], allAmenities = [], offices = [], myOfficeId = null;
 const highlights = { glow: true, bounds: true, labels: true, ...store.get('ff-highlights', {}) };
 
 async function boot() {
-  const cities = await fetch('/data/cities.json').then((r) => r.json()).catch(() => ({ gurgaon: { name: 'Gurugram' } }));
+  cities = await fetch('/data/cities.json').then((r) => r.json()).catch(() => ({ gurgaon: { name: 'Gurugram' } }));
   cityId = cities[params.get('city')] ? params.get('city') : 'gurgaon';
-  const [city, shapes] = await Promise.all([
+  const [city, shapes, allOffices] = await Promise.all([
     fetch(`/data/${cityId}.json`).then((r) => r.json()),
     fetch(`/data/${cityId}-shapes.geojson`).then((r) => r.json()),
+    fetch('/data/offices.json').then((r) => (r.ok ? r.json() : [])).catch(() => []),
   ]);
   data = city;
+  const METRO = { gurgaon: 'ncr', noida: 'ncr', 'greater-noida': 'ncr', ghaziabad: 'ncr' };
+  const metro = METRO[cityId] || cityId;
+  offices = allOffices.filter((o) => (o.metro || o.city) === metro);
+  myOfficeId = store.get(`ff-office-${cityId}`, null);
   OVERVIEW.center = city.city.center;
   OVERVIEW.zoom = city.city.zoom || OVERVIEW.zoom;
   byId = new Map(city.societies.map((s) => [s.id, s]));
@@ -407,6 +413,24 @@ function renderCard(s) {
   const near = s.nearby || {};
   const nearRows = [['park', 'Park'], ['metro', 'Metro'], ['rail', 'Rail station'], ['school', 'School'], ['hospital', 'Hospital'], ['shopping', 'Mall or supermarket']]
     .filter(([k]) => near[k]).map(([k, l]) => `<div><span>${l}</span><b>${metres(near[k].m)}</b><small>${esc(near[k].name || '')}${near[k].n > 1 ? ` · ${near[k].n} within 1 km` : ''}</small></div>`).join('');
+  // Commute: straight-line distance to the offices people work at. The list is curated in data/offices.json.
+  let commuteBlock = '';
+  let commute = null;
+  if (offices.length) {
+    const ranked = rankOffices(s, offices);
+    const top = ranked.slice(0, 5);
+    const chosen = ranked.find((o) => o.id === myOfficeId) || top[0] || null;
+    const where = (o) => (o.city && o.city !== cityId ? ` · ${cities[o.city]?.name || o.city}` : '');
+    const opt = (o) => `<option value="${esc(o.id)}"${o.id === chosen?.id ? ' selected' : ''}>${esc(`${o.name}${where(o)} (${formatDistance(o.m)})`)}</option>`;
+    const topIds = new Set(top.map((o) => o.id));
+    const rest = ranked.filter((o) => !topIds.has(o.id));
+    const options = `<optgroup label="Nearest 5">${top.map(opt).join('')}</optgroup>${rest.length ? `<optgroup label="All offices">${rest.map(opt).join('')}</optgroup>` : ''}`;
+    const line = (o) => (o
+      ? `<b>${formatDistance(o.m)}</b> straight line to ${esc(o.name)}${o.address ? ` <span class="fine">${esc(o.address)}</span>` : ''} · <a href="https://www.google.com/maps/dir/?api=1&origin=${s.lat},${s.lng}&destination=${o.lat},${o.lng}" target="_blank" rel="noopener">Directions</a>${o.source ? ` · <a href="${esc(o.source)}" target="_blank" rel="noopener" title="Office location on OpenStreetMap">map</a>` : ''}`
+      : '<span class="fine">No office selected.</span>');
+    commuteBlock = `<h4>Commute to work</h4><div class="commute"><select id="c-office" aria-label="Your office">${options}</select><div class="commute-line" id="c-office-line">${line(chosen)}</div><div class="fine">Straight-line distance. Pick your office once and every society shows it.</div></div>`;
+    commute = { ranked, line };
+  }
   const ratingBars = d && Object.keys(d.ratings || {}).length ? `<div class="bars">${Object.entries(d.ratings).map(([k, v]) => `<div><span>${esc(k)}</span><i style="--w:${(v / 5) * 100}%"></i><b>${v}</b></div>`).join('')}</div>` : '';
   const reviews = d?.reviews?.length ? `<div class="reviews">${d.reviews.slice(0, 3).map((r) => `<blockquote>${esc(r.text)}<cite>${esc(r.by || 'Resident')}${r.date ? ' · ' + esc(r.date) : ''}</cite></blockquote>`).join('')}</div>` : '';
   const trend = d?.trend?.length > 1 ? sparkline(d.trend) : '';
@@ -454,6 +478,7 @@ function renderCard(s) {
     ${unitRows ? `<table><tr><th>Unit</th><th>Bedrooms</th><th></th><th>Source</th></tr>${unitRows}</table>` : '<div class="fine">No unit types listed.</div>'}
     ${reraBlock}
     ${nearRows ? `<h4>Nearby</h4><div class="near">${nearRows}</div>` : ''}
+    ${commuteBlock}
     ${ratingBars ? `<h4>What residents rate</h4>${ratingBars}` : ''}${reviews}
     ${facts || amen ? `<h4>Amenities (${s.amenities.length})</h4><div class="amen">${facts}${amen}</div>` : ''}
     ${about}
@@ -469,6 +494,14 @@ function renderCard(s) {
   $('card').hidden = false;
   $('c-close').onclick = () => { stopTour(); closeCard(); };
   $('c-star').onclick = () => { toggle(myList, s.id); saveList(); renderCard(s); renderResults(); };
+  if (commute) {
+    const sel = $('c-office');
+    sel.onchange = () => {
+      const o = commute.ranked.find((x) => x.id === sel.value);
+      $('c-office-line').innerHTML = commute.line(o);
+      if (o) { myOfficeId = o.id; store.set(`ff-office-${cityId}`, o.id); }
+    };
+  }
   if (!details) loadDetails().then(() => { if (selected === s.id) renderCard(s); });
 }
 

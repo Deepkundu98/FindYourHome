@@ -147,6 +147,12 @@ body.nolog .card { bottom: var(--gap); }
 .near { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
 .near div { display: grid; grid-template-columns: 1fr auto; padding: 7px 9px; border-radius: 9px; background: var(--chip); font-size: 11.5px; }
 .near small { grid-column: 1 / -1; color: var(--muted); font-size: 10.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.commute { display: grid; gap: 6px; }
+.commute select { width: 100%; background: var(--chip); border: 1px solid var(--line); border-radius: 9px; padding: 7px 9px; font-size: 12px; color-scheme: dark; }
+.commute select option, .commute select optgroup { background: var(--bg); color: var(--text); }
+body[data-base=light] .commute select { color-scheme: light; }
+.commute-line { font-size: 12px; color: var(--muted); }
+.commute-line b { color: var(--text); font-weight: 600; }
 .bars { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px; }
 .bars div { display: grid; grid-template-columns: 80px 1fr 24px; align-items: center; gap: 6px; font-size: 11px; color: var(--muted); }
 .bars i { height: 4px; border-radius: 2px; background: linear-gradient(90deg, var(--accent) var(--w), var(--chip-line) var(--w)); }
