@@ -81,6 +81,8 @@ Open any society and a **Commute to work** box shows how far it is from the offi
 
 The offices are a curated seed in `data/offices.json`: company campuses (Infosys, HCL, Adobe, American Express, Ericsson, Genpact and others) and the business parks they sit in (DLF Cyber City, Udyog Vihar, Logix Cyber Park). Every point is an OpenStreetMap feature and links back to it. Distances are straight-line (haversine), never a road estimate, and the note under the box says so. Nothing is estimated.
 
+Each office names the city it is in and the metro that city belongs to, and `pipeline/offices.py` rejects a row whose metro disagrees with `data/cities.json`. The app shows the offices of the metro the open city is in, so this keeps a published office from being one the site quietly leaves out.
+
 To add or move an office, edit `data/offices.json` and publish it:
 
 ```bash
