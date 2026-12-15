@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { formatDistance, haversineM, nearestOffices, officeDistance, rankOffices } from './commute.js';
+import { formatDistance, haversineM, nearestOffices, officeDistance, officesForCity, rankOffices } from './commute.js';
 
 const DELHI = { lat: 28.6139, lng: 77.209 };
 const GURUGRAM = { lat: 28.4595, lng: 77.0266 };
@@ -57,5 +57,29 @@ describe('formatDistance', () => {
   it('shows metres under a kilometre and km above', () => {
     expect(formatDistance(480)).toBe('480 m');
     expect(formatDistance(1234)).toBe('1.2 km');
+  });
+});
+
+describe('officesForCity', () => {
+  const cities = {
+    gurgaon: { name: 'Gurugram', metro: 'ncr' },
+    noida: { name: 'Noida', metro: 'ncr' },
+    mumbai: { name: 'Mumbai', metro: 'mumbai' },
+  };
+  const inNcr = { id: 'a', city: 'gurgaon', metro: 'ncr' };
+  const inNcrWithoutMetro = { id: 'b', city: 'noida' };
+  const inMumbai = { id: 'c', city: 'mumbai', metro: 'mumbai' };
+
+  it('keeps the offices of the same metro and drops the others', () => {
+    expect(officesForCity([inNcr, inMumbai], 'gurgaon', cities).map((o) => o.id)).toEqual(['a']);
+  });
+  it('keeps an office row that has no metro of its own when its city is in the metro', () => {
+    expect(officesForCity([inNcrWithoutMetro], 'noida', cities).map((o) => o.id)).toEqual(['b']);
+  });
+  it('shows the offices of the metro whichever city of it is open', () => {
+    expect(officesForCity([inNcr, inNcrWithoutMetro], 'noida', cities)).toHaveLength(2);
+  });
+  it('returns nothing when the city has no metro of its own', () => {
+    expect(officesForCity([inNcr], 'bengaluru', cities)).toEqual([]);
   });
 });

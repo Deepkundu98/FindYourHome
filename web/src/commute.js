@@ -36,3 +36,17 @@ export function formatDistance(m) {
   if (m == null) return '';
   return m >= 1000 ? `${(m / 1000).toFixed(1)} km` : `${Math.round(m / 10) * 10} m`;
 }
+
+// The metro a city belongs to. It is published with the city in /data/cities.json, so the app
+// and the pipeline's validator read the same mapping and cannot drift apart.
+export function cityMetro(cityId, cities) {
+  return cities?.[cityId]?.metro || null;
+}
+
+// The offices a city shows: the ones in its own metro. An office row without a metro falls
+// back to the metro of its own city, so a row can never be dropped without a word.
+export function officesForCity(offices, cityId, cities) {
+  const metro = cityMetro(cityId, cities);
+  if (!metro) return [];
+  return (offices || []).filter((o) => (o.metro || cities?.[o.city]?.metro) === metro);
+}

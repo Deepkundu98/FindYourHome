@@ -4,7 +4,7 @@ import { searchSocieties } from './search.js';
 import { createFeed } from './feed.js';
 import { LOCATE_MESSAGES, locate, pickOnMap } from './locate.js';
 import { AMENITY_KEYS, DEFAULT_CRITERIA, NEAR, RANK, feetLabel, formatINR, matchSociety, matchUnit, priceFor, roomPasses } from './filters.js';
-import { formatDistance, rankOffices } from './commute.js';
+import { formatDistance, officesForCity, rankOffices } from './commute.js';
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -43,9 +43,7 @@ async function boot() {
     fetch('/data/offices.json').then((r) => (r.ok ? r.json() : [])).catch(() => []),
   ]);
   data = city;
-  const METRO = { gurgaon: 'ncr', noida: 'ncr', 'greater-noida': 'ncr', ghaziabad: 'ncr' };
-  const metro = METRO[cityId] || cityId;
-  offices = allOffices.filter((o) => (o.metro || o.city) === metro);
+  offices = officesForCity(allOffices, cityId, cities);
   myOfficeId = store.get(`ff-office-${cityId}`, null);
   OVERVIEW.center = city.city.center;
   OVERVIEW.zoom = city.city.zoom || OVERVIEW.zoom;
@@ -426,7 +424,7 @@ function renderCard(s) {
     const rest = ranked.filter((o) => !topIds.has(o.id));
     const options = `<optgroup label="Nearest 5">${top.map(opt).join('')}</optgroup>${rest.length ? `<optgroup label="All offices">${rest.map(opt).join('')}</optgroup>` : ''}`;
     const line = (o) => (o
-      ? `<b>${formatDistance(o.m)}</b> straight line to ${esc(o.name)}${o.address ? ` <span class="fine">${esc(o.address)}</span>` : ''} · <a href="https://www.google.com/maps/dir/?api=1&origin=${s.lat},${s.lng}&destination=${o.lat},${o.lng}" target="_blank" rel="noopener">Directions</a>${o.source ? ` · <a href="${esc(o.source)}" target="_blank" rel="noopener" title="Office location on OpenStreetMap">map</a>` : ''}`
+      ? `<b>${formatDistance(o.m)}</b> straight line to ${esc(o.name)} · <a href="https://www.google.com/maps/dir/?api=1&origin=${s.lat},${s.lng}&destination=${o.lat},${o.lng}" target="_blank" rel="noopener">Directions</a>${o.source ? ` · <a href="${esc(o.source)}" target="_blank" rel="noopener" title="Office location on OpenStreetMap">map</a>` : ''}`
       : '<span class="fine">No office selected.</span>');
     commuteBlock = `<h4>Commute to work</h4><div class="commute"><select id="c-office" aria-label="Your office">${options}</select><div class="commute-line" id="c-office-line">${line(chosen)}</div><div class="fine">Straight-line distance. Pick your office once and every society shows it.</div></div>`;
     commute = { ranked, line };

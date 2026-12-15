@@ -1,1 +1,1 @@
-{"ghaziabad": {"name": "Ghaziabad"}, "greater-noida": {"name": "Greater Noida"}, "gurgaon": {"name": "Gurugram"}, "noida": {"name": "Noida"}}
+{"ghaziabad": {"name": "Ghaziabad", "metro": "ncr"}, "greater-noida": {"name": "Greater Noida", "metro": "ncr"}, "gurgaon": {"name": "Gurugram", "metro": "ncr"}, "noida": {"name": "Noida", "metro": "ncr"}}

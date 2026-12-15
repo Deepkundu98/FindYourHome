@@ -581,7 +581,10 @@ def main(city="gurgaon"):
     from collections import Counter
     built = sorted(p.stem for p in WEB.glob("*.json") if p.stem != "cities")
     all_cfg = json.loads((ROOT.parent / "data" / "cities.json").read_text(encoding="utf-8"))
-    (WEB / "cities.json").write_text(json.dumps({c: {"name": all_cfg[c]["name"]} for c in built if c in all_cfg}))
+    # The metro is published with the city: the office list is grouped by metro, and the app must be
+    # able to work out which metro a city belongs to without a second copy of the mapping.
+    (WEB / "cities.json").write_text(json.dumps(
+        {c: {"name": all_cfg[c]["name"], "metro": all_cfg[c].get("metro", c)} for c in built if c in all_cfg}))
     print(doc["counts"], Counter(s["shape"] for s in societies), Counter(s["kind"] for s in societies), "features", len(shapes))
 
 
